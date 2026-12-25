@@ -1,16 +1,30 @@
 import { useState } from 'react'
 import { buildInquiryMessage } from '../data/contact'
-import { today } from '../lib/booking'
+import { isDate, MAX_TRAVELERS, today } from '../lib/booking'
+import { useRoute } from '../hooks/useRoute'
 import { productUrl } from '../data/catalog'
 import { useTravel } from '../context/useTravel'
 import Icon from './Icon'
 import ContactChannels, { PhoneLink } from './ContactChannels'
 
 export default function InquiryPanel({ product, selected, compact = false }) {
-  const { money, notify } = useTravel()
-  const [destination, setDestination] = useState('')
-  const [date, setDate] = useState('')
-  const [travelers, setTravelers] = useState('2')
+  const { notify } = useTravel()
+  const { params } = useRoute()
+  const [destination, setDestination] = useState(() =>
+    (params.get('destination') || '').slice(0, 120),
+  )
+  const [date, setDate] = useState(() => {
+    const value = params.get('date')
+    return isDate(value) && value >= today() && value <= '2100-12-31'
+      ? value
+      : ''
+  })
+  const [travelers, setTravelers] = useState(() => {
+    const value = Number(params.get('adults'))
+    return Number.isInteger(value) && value >= 1 && value <= MAX_TRAVELERS
+      ? String(value)
+      : '2'
+  })
   const [notes, setNotes] = useState('')
   const [showMessage, setShowMessage] = useState(false)
   const message = buildInquiryMessage({
@@ -55,10 +69,8 @@ export default function InquiryPanel({ product, selected, compact = false }) {
       aria-label="Trip enquiry"
     >
       {product ? (
-        <div className="inquiry-price">
-          <small>Guide price from</small>
-          <strong>{money(selected?.price ?? product.price)}</strong>
-          <span>{selected?.unit || product.unit}</span>
+        <div className="inquiry-summary">
+          <span className="eyebrow">Plan this experience</span>
           {selected && <p className="selected-option-name">{selected.name}</p>}
         </div>
       ) : (
@@ -67,8 +79,8 @@ export default function InquiryPanel({ product, selected, compact = false }) {
       {!compact && <h2>Let’s plan your trip</h2>}
       {!compact && (
         <p>
-          Tell us your dates and wishes. We’ll help you shape the itinerary and
-          confirm a personalised quote.
+          Tell us your dates and wishes. We’ll help you shape an itinerary
+          around your interests.
         </p>
       )}
       <form onSubmit={(event) => event.preventDefault()}>
@@ -101,6 +113,7 @@ export default function InquiryPanel({ product, selected, compact = false }) {
               type="number"
               aria-label="Travelers"
               min="1"
+              max={MAX_TRAVELERS}
               step="1"
               value={travelers}
               onChange={(event) => setTravelers(event.target.value)}
@@ -160,8 +173,8 @@ export default function InquiryPanel({ product, selected, compact = false }) {
         <PhoneLink />
       )}
       <small className="inquiry-note">
-        Prices and itineraries are indicative. Final details are agreed directly
-        with our team.
+        Itineraries are suggestions. Confirm your dates, services and final
+        arrangements directly with our team.
       </small>
     </aside>
   )

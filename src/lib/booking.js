@@ -158,6 +158,8 @@ export function filterProducts(
         )
       }),
   )
+  if (sort === 'name-asc')
+    result.sort((a, b) => a.title.localeCompare(b.title, 'en'))
   if (sort === 'price-asc') result.sort((a, b) => a.price - b.price)
   if (sort === 'price-desc') result.sort((a, b) => b.price - a.price)
   if (sort === 'rating')

@@ -13,7 +13,8 @@ Mặc định http://localhost:5173. Build production: `npm run build`; xem buil
 
 ## Phạm vi hiện tại
 
-- Trang chủ, bốn nhóm ý tưởng/dịch vụ, tìm kiếm theo địa danh và lọc/sắp xếp.
+- Trang chủ theo ảnh tham chiếu mới: hero, tìm kiếm kèm ngày/số khách, 8 điểm đến, 5 nhóm dịch vụ (Transportations, Hotels, Attractions tickets, Cruises, Tours), khám phá tour theo sở thích, 4 ý tưởng hành trình và chân trang.
+- Bốn nhóm ý tưởng/dịch vụ, tìm kiếm theo địa danh và lọc/sắp xếp.
 - Trang chi tiết có ảnh, thông tin, lịch trình và các gói tham khảo trong bộ mẫu.
 - Lưu ý tưởng yêu thích tại trình duyệt, không yêu cầu tài khoản.
 - Khung tư vấn: ngày dự kiến, số khách, mong muốn; nút WhatsApp chuẩn bị sẵn tin nhắn chứa tên trải nghiệm, gói và đường dẫn trang.
@@ -39,9 +40,11 @@ Website chỉ chuẩn bị tin nhắn và mở ứng dụng/trang liên hệ. Kh
 
 ## Nội dung và giao diện
 
-Ảnh, màu, font và cấu trúc chính kế thừa bộ mẫu trong `stitch_vietjourney_travel_experiences_platform/`; thư mục gốc được giữ nguyên. Nội dung và giá hiện là dữ liệu tham khảo từ bộ mẫu, cần cập nhật theo các tour/dịch vụ thực tế trước khi xuất bản. Giá được ghi là giá tham khảo; tỷ giá USD/EUR là ước tính cố định.
+Ảnh, màu, font và cấu trúc chính kế thừa bộ mẫu trong `stitch_vietjourney_travel_experiences_platform/`; thư mục gốc được giữ nguyên. Nội dung hiện là dữ liệu tham khảo từ bộ mẫu, cần cập nhật theo các tour/dịch vụ thực tế trước khi xuất bản. Giao diện chỉ giới thiệu thông tin: không hiển thị giá, giá gạch ngang, đơn vị tính giá, bộ lọc theo ngân sách, sắp xếp theo giá hay chọn tiền tệ. Danh sách hỗ trợ sắp xếp đề xuất và tên A–Z; tham số lọc/sắp xếp giá trong URL cũ được bỏ qua. Các trường giá nội bộ và module demo cũ được giữ để bảo toàn dữ liệu/API, không sử dụng để hiển thị trên các route công khai.
 
-Màn detail hiện theo bố cục trang hoạt động GetYourGuide: gallery ba ảnh, cột tư vấn cố định, timeline và các mục nội dung. Xem `docs/detail-reference.md` về phạm vi và giới hạn đối chiếu. CSS ở `src/styles/activity-detail.css`, ánh xạ nội dung ở `src/data/activity.js`; các trang khác giữ giao diện hiện có.
+Màn detail hiện theo bố cục trang hoạt động GetYourGuide: gallery ba ảnh, cột tư vấn cố định, timeline và các mục nội dung. Xem `docs/detail-reference.md` về phạm vi và giới hạn đối chiếu. CSS ở `src/styles/activity-detail.css`, ánh xạ nội dung ở `src/data/activity.js`; các trang danh sách giữ giao diện hiện có.
+
+Trang chủ dùng `src/data/home.js` và CSS riêng `src/styles/home.css`. Số hoạt động, điểm đánh giá và lượng đánh giá trong ảnh là dữ liệu mẫu, cần thay bằng dữ liệu được xác minh trước khi xuất bản. Nhãn khan hiếm được thay bằng “Popular choice” vì chưa có tồn chỗ trực tiếp. Header và footer giữ luồng liên hệ thay cho giỏ hàng/tài khoản. Chín ảnh bổ sung được tạo bằng công cụ image_gen tích hợp, lưu trong `public/images/`; đường dẫn và prompt từng ảnh ở `docs/homepage-image-prompts.json`. Bốn ô khám phá đều có ảnh; Phong Nha và Hà Giang tạm dùng lại ảnh phong cảnh Ninh Bình/Sa Pa, ô Cần Thơ dùng ảnh chợ nổi Cái Răng có sẵn. Năm thẻ dịch vụ mở danh sách tương ứng; Tours dùng `/search?collection=tours`, nhóm sở thích thêm tham số `interest` để lọc tour. Các thẻ tour trong danh sách mở trang chi tiết tương ứng; ô ý tưởng hành trình điền sẵn tên vào trang liên hệ.
 
 Dữ liệu danh sách ở `src/data/catalog.json`, cấu hình và nội dung chi tiết ở `src/data/catalog.js`. Chỉ bốn trang chi tiết mẫu có nội dung chi tiết tương ứng; sản phẩm còn lại sử dụng mô tả/ảnh của chính sản phẩm, không gán phòng hay lịch trình của sản phẩm khác.
 

@@ -51,6 +51,8 @@ const symbols = {
   activity: 'local_activity',
   area: 'square_foot',
   available: 'event_available',
+  hiking: 'hiking',
+  heritage: 'temple_buddhist',
 }
 
 export default function Icon({

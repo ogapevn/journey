@@ -1,0 +1,56 @@
+[
+  {
+    "name": "hanoi",
+    "path": "public/images/hanoi.jpg",
+    "prompt": "Use case: photorealistic-natural. Asset type: Vietnam travel website destination photograph, portrait 3:4. Hanoi's red The Huc bridge curving over Hoan Kiem lake toward Ngoc Son temple, lush trees, distant Hanoi buildings. Elevated viewpoint, warm daylight, realistic editorial travel photography. No text, logos, border or watermark.",
+    "method": "Built-in image_gen; resized and JPEG encoded for web delivery."
+  },
+  {
+    "name": "ninh-binh",
+    "path": "public/images/ninh-binh.jpg",
+    "prompt": "Use case: photorealistic-natural. Asset type: premium Vietnam travel website photograph. Portrait 3:4. A small traditional rowboat with two travelers and a local rower in the foreground of the emerald Trang An river winding between tall forest-covered limestone cliffs, Ninh Binh Vietnam. Lush vegetation, soft cloudy daylight. Natural colors, finely detailed realistic scenery. No typography, logo, frame or watermark.",
+    "method": "Built-in image_gen; resized and JPEG encoded for web delivery."
+  },
+  {
+    "name": "ho-chi-minh-city",
+    "path": "public/images/ho-chi-minh-city.jpg",
+    "prompt": "Use case: photorealistic-natural. Asset type: premium Vietnam travel website photograph. Portrait 3:4. Elevated view of central Ho Chi Minh City Vietnam at warm golden hour, busy leafy avenue leading toward Bitexco tower and modern skyline, historic low buildings in foreground, realistic travel photography. Natural colors, finely detailed realistic scenery. No typography, logo, frame or watermark.",
+    "method": "Built-in image_gen; resized and JPEG encoded for web delivery."
+  },
+  {
+    "name": "phu-quoc",
+    "path": "public/images/phu-quoc.jpg",
+    "prompt": "Use case: photorealistic-natural. Asset type: premium Vietnam travel website photograph. Portrait 3:4. Phu Quoc Vietnam beach, tall leaning coconut palms sweeping from upper left over powder white sand and clear turquoise sea, green island hills in distance, a few small wooden boats, bright natural tropical daylight. Natural colors, finely detailed realistic scenery. No typography, logo, frame or watermark.",
+    "method": "Built-in image_gen; resized and JPEG encoded for web delivery."
+  },
+  {
+    "name": "cu-chi",
+    "path": "public/images/cu-chi.jpg",
+    "prompt": "Use case: photorealistic-natural. Asset type: premium Vietnam travel website photograph. Landscape 4:3. Cu Chi tunnels Vietnam, a local guide and traveler beside a small rectangular open underground tunnel entrance in dense tropical jungle, earthy forest path, authentic editorial travel photo, daytime. Natural colors, finely detailed realistic scenery. No typography, logo, frame or watermark.",
+    "method": "Built-in image_gen; resized and JPEG encoded for web delivery."
+  },
+  {
+    "name": "phu-quoc-snorkeling",
+    "path": "public/images/phu-quoc-snorkeling.jpg",
+    "prompt": "Use case: photorealistic-natural. Asset type: premium Vietnam travel website photograph. Landscape 4:3. Traditional wooden Vietnamese excursion boat floating over transparent turquoise water and visible coral reef near Phu Quoc islands, green island on horizon, sunny daylight, no text. Natural colors, finely detailed realistic scenery. No typography, logo, frame or watermark.",
+    "method": "Built-in image_gen; resized and JPEG encoded for web delivery."
+  },
+  {
+    "name": "hanoi-food",
+    "path": "public/images/hanoi-food.jpg",
+    "prompt": "Use case: photorealistic-natural. Asset type: premium Vietnam travel website photograph. Landscape 4:3. Steaming bowl of Vietnamese pho with herbs on low street-side table in sharp focus in foreground, bustling Hanoi Old Quarter street with diners and scooters softly behind, natural authentic food travel photography. Natural colors, finely detailed realistic scenery. No typography, logo, frame or watermark.",
+    "method": "Built-in image_gen; resized and JPEG encoded for web delivery."
+  },
+  {
+    "name": "sa-pa",
+    "path": "public/images/sa-pa.jpg",
+    "prompt": "Use case: photorealistic-natural. Asset type: premium Vietnam travel website photograph. Landscape 4:3. Lush green terraced rice fields curving along a Sa Pa Vietnam valley, narrow river and village below, misty mountain layers behind, tiny hikers on a footpath, soft overcast morning light. Natural colors, finely detailed realistic scenery. No typography, logo, frame or watermark.",
+    "method": "Built-in image_gen; resized and JPEG encoded for web delivery."
+  },
+  {
+    "name": "mu-cang-chai",
+    "path": "public/images/mu-cang-chai.jpg",
+    "prompt": "Use case: photorealistic-natural. Asset type: premium Vietnam travel website photograph. Landscape 16:10. Broad valley of spectacular golden green rice terraces in Mu Cang Chai Yen Bai Vietnam, curving terraces covering the foreground slopes, mountain layers and sun rays in distance, warm afternoon travel photography. Natural colors, finely detailed realistic scenery. No typography, logo, frame or watermark.",
+    "method": "Built-in image_gen; resized and JPEG encoded for web delivery."
+  }
+]

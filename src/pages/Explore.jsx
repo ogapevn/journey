@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { categories, destinations, products } from '../data/catalog'
+import { allProducts, categories, destinations } from '../data/catalog'
 import { normalize, matchesSearch } from '../lib/booking'
 import Link from '../components/Link'
 import Icon from '../components/Icon'
@@ -12,7 +12,7 @@ export default function Explore({ slug }) {
     (item) => normalize(item.name).replaceAll(' ', '-') === slug,
   )
   if (destination) {
-    const items = products.filter(
+    const items = allProducts.filter(
       (product) =>
         matchesSearch(product, destination.name) &&
         (category === 'all' || category === product.category),

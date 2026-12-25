@@ -1,5 +1,6 @@
 import source from './catalog.json'
 import presentation from './presentation.json'
+import { featuredTours, homeDestinations } from './home'
 
 const referenceListings = {
   hotels: 'sell_hotels',
@@ -96,13 +97,13 @@ export const extraProducts = [
     description: 'Cable car · Golden Bridge · International buffet',
   },
 ]
-export const allProducts = [...products, ...extraProducts]
+export const allProducts = [...products, ...extraProducts, ...featuredTours]
 export const categoryById = (id) =>
   categories.find((category) => category.id === id)
 export const productById = (id) =>
   allProducts.find((product) => product.id === id)
 export const initialFilters = {
-  hotels: ['5-star luxury', 'Free breakfast', 'Under 7,000,000 ₫ / night'],
+  hotels: ['5-star luxury', 'Free breakfast'],
   cruises: ['2 days · 1 night', 'Private balcony'],
   transportation: ['Private & Shared'],
   attractions: ['Instant QR ticket'],
@@ -110,7 +111,7 @@ export const initialFilters = {
 export const filterLabels = { '5-star luxury': '5-star' }
 export const productUrl = (product) => `/experiences/${product.id}`
 
-export const destinations = [
+const legacyDestinations = [
   {
     name: 'Hanoi',
     description: 'Old Quarter stories & timeless charm',
@@ -143,16 +144,16 @@ export const destinations = [
   },
 ]
 
+export const destinations = [
+  ...homeDestinations,
+  ...legacyDestinations.filter(
+    (destination) =>
+      !homeDestinations.some((item) => item.name === destination.name),
+  ),
+]
+
 export const filtersByCategory = {
   hotels: [
-    {
-      title: 'Nightly budget (VND)',
-      options: [
-        'Under 2,500,000 ₫',
-        '2,500,000 – 5,000,000 ₫',
-        '5,000,000 – 7,000,000 ₫',
-      ],
-    },
     {
       title: 'Star classification',
       options: ['5-star luxury', '4-star upscale', '3-star comfort'],
@@ -192,14 +193,6 @@ export const filtersByCategory = {
     {
       title: 'Attraction type',
       options: ['Cable car', 'Theme park', 'Heritage site'],
-    },
-    {
-      title: 'Price per person',
-      options: [
-        'Under 500,000 ₫',
-        '500,000 – 900,000 ₫',
-        '900,000 ₫ and above',
-      ],
     },
   ],
 }

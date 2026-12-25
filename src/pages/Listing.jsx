@@ -8,6 +8,7 @@ import {
   filterLabels,
 } from '../data/catalog'
 import { filterProducts } from '../lib/booking'
+import { featuredTours, interests } from '../data/home'
 import Link from '../components/Link'
 import { navigate } from '../hooks/useRoute'
 import Icon from '../components/Icon'
@@ -125,6 +126,10 @@ function DestinationMap({ items }) {
 
 export default function Listing({ category, params }) {
   const config = categoryById(category)
+  const toursOnly = !config && params.get('collection') === 'tours'
+  const interest = toursOnly
+    ? interests.find((item) => item.id === params.get('interest'))
+    : undefined
   const query = params.get('q') || ''
   const groups = config ? filtersByCategory[category] : []
   const selected = params.has('filter')
@@ -136,14 +141,18 @@ export default function Listing({ category, params }) {
             initialFilters[category]?.includes(value),
         )
     : []
-  const sort = params.get('sort') || 'recommended'
+  const sort = params.get('sort') === 'name-asc' ? 'name-asc' : 'recommended'
   const [drawer, setDrawer] = useState(false)
   const [view, setView] = useState('list')
   const [limit, setLimit] = useState(4)
   const [activeCategory, setActiveCategory] = useState('all')
   let source = config
     ? allProducts.filter((product) => product.category === category)
-    : allProducts
+    : toursOnly
+      ? featuredTours
+      : allProducts
+  if (interest)
+    source = source.filter((product) => product.interests.includes(interest.id))
   if (category === 'hotels') {
     const order = [
       'hyatt-regency-danang-resort',
@@ -159,15 +168,20 @@ export default function Listing({ category, params }) {
   if (activeCategory !== 'all')
     source = source.filter((product) => product.category === activeCategory)
   let filtered = filterProducts(source, query, selected, groups, sort)
-  if (selected.includes('Under 7,000,000 ₫ / night'))
-    filtered = filtered.filter((product) => product.price < 7000000)
   const duration = params.get('duration')
   if (duration === 'overnight')
     filtered = filtered.filter((product) => product.duration.includes('2 days'))
   if (duration === 'day')
     filtered = filtered.filter((product) => product.cruiseFormat === 'day')
   const title =
-    config?.label || (query ? `Things to do in ${query}` : 'Discover Vietnam')
+    config?.label ||
+    (interest
+      ? `${interest.label} tours`
+      : toursOnly
+        ? 'Tours'
+        : query
+          ? `Things to do in ${query}`
+          : 'Discover Vietnam')
   const toggleFilter = (option) => {
     const next = selected.includes(option)
       ? selected.filter((item) => item !== option)
@@ -208,8 +222,7 @@ export default function Listing({ category, params }) {
         }}
       >
         <option value="recommended">Recommended</option>
-        <option value="price-asc">Price: Low to High</option>
-        <option value="price-desc">Price: High to Low</option>
+        <option value="name-asc">Name: A to Z</option>
       </select>
     </label>
   )
@@ -230,6 +243,7 @@ export default function Listing({ category, params }) {
             category={category || 'hotels'}
             hero={!config}
             initial={Object.fromEntries(params)}
+            collection={toursOnly ? 'tours' : undefined}
             compact
           />
         </div>
@@ -238,7 +252,9 @@ export default function Listing({ category, params }) {
         <Breadcrumbs
           items={[
             { label: 'Vietnam', href: '/destinations' },
-            { label: config?.label || 'Search results' },
+            {
+              label: config?.label || (toursOnly ? 'Tours' : 'Search results'),
+            },
           ]}
         />
         <div className="listing-heading">
@@ -274,7 +290,7 @@ export default function Listing({ category, params }) {
             {sortControl}
           </div>
         </div>
-        {!config && (
+        {!config && !toursOnly && (
           <div className="search-category-pills">
             <button
               className={`button button-outline ${activeCategory === 'all' ? 'selected' : ''}`}

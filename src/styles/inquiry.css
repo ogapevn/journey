@@ -615,3 +615,28 @@ body:has(.inquiry-panel) .contact-dock {
     display: flex;
   }
 }
+
+/* Informational catalogue: details and contact actions replace pricing. */
+.product-card .card-actions {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 8px;
+}
+.product-card-list .card-actions {
+  border-top: 1px solid var(--border);
+  padding-top: 12px;
+}
+.inquiry-summary .selected-option-name {
+  margin: 8px 0 16px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+}
+.activity-option .activity-option-action {
+  justify-content: flex-end;
+}
+.activity-mobile-bar > span {
+  min-width: 0;
+  font-size: 14px;
+  font-weight: 600;
+}

@@ -28,7 +28,6 @@ export function SaveButton({ product, label = false }) {
 }
 
 export default function ProductCard({ product, list = false }) {
-  const { money } = useTravel()
   const { params } = useRoute()
   const bookingParams = new URLSearchParams()
   for (const name of ['date', 'endDate', 'adults', 'rooms'])
@@ -102,25 +101,7 @@ export default function ProductCard({ product, list = false }) {
             <Icon name="compass" size={16} />
             Make it your own
           </span>
-          <div className="card-price-action">
-            {list && (
-              <span className="card-cancellation">
-                <Icon name="compass" size={16} />
-                Personalised itinerary
-              </span>
-            )}
-            <div className="card-price">
-              <small className="guide-price-label">Guide price from</small>
-              <strong>{money(product.price)}</strong>
-              <span className="desktop-copy">{product.unit}</span>
-              <span className="mobile-only">
-                {' '}
-                /{' '}
-                {product.unit === 'per room / night'
-                  ? 'night'
-                  : product.unit.replace('per ', '')}
-              </span>
-            </div>
+          <div className="card-actions">
             <Button href={href} className="button-small">
               {config.action}
             </Button>

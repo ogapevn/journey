@@ -179,3 +179,30 @@ test('filters combine alternatives within a group and intersect across groups', 
     ['b', 'c'],
   )
 })
+
+test('informational listings can sort alphabetically without changing the catalogue', () => {
+  const items = [
+    {
+      id: 'b',
+      title: 'Hoi An',
+      location: '',
+      description: '',
+      category: 'attractions',
+    },
+    {
+      id: 'a',
+      title: 'Da Nang',
+      location: '',
+      description: '',
+      category: 'attractions',
+    },
+  ]
+  assert.deepEqual(
+    filterProducts(items, '', [], [], 'name-asc').map(({ id }) => id),
+    ['a', 'b'],
+  )
+  assert.deepEqual(
+    items.map(({ id }) => id),
+    ['b', 'a'],
+  )
+})

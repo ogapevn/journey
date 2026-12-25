@@ -20,14 +20,15 @@ test('home introduces travel ideas and provides real contact destinations', asyn
 }, testInfo) => {
   await page.goto('/')
   await expect(page.getByRole('heading', { level: 1 })).toHaveText(
-    'Your Vietnam journey, thoughtfully designed',
+    'Experiences worth traveling for',
   )
-  await expect(page.locator('.home-section')).toHaveCount(4)
+  await expect(page.locator('.home-destination-card')).toHaveCount(8)
+  await expect(page.locator('.home-service-card')).toHaveCount(5)
   await expectContactLinks(
     page.locator(
       testInfo.project.name === 'mobile'
         ? '.footer-contact-mobile'
-        : '.contact-dock',
+        : '.home-footer .footer-grid',
     ),
   )
   await expect(
@@ -36,6 +37,7 @@ test('home introduces travel ideas and provides real contact destinations', asyn
   await expect(
     page.getByRole('link', { name: /Cart,|Your profile|Proceed to checkout/ }),
   ).toHaveCount(0)
+  await page.locator('.home-service-card').first().click()
   await page
     .locator('.product-card')
     .first()
@@ -59,9 +61,7 @@ test('destination search, filtering and sorting still work without a booking for
     .getByLabel('Find places and things to do', { exact: true })
     .first()
     .fill('Đà Nẵng')
-  await page
-    .getByRole('button', { name: 'Explore experiences', exact: true })
-    .click()
+  await page.getByRole('button', { name: 'Search', exact: true }).click()
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Đà Nẵng')
   await expect(page.locator('.product-card').first()).toBeVisible()
   await page.goto('/hotels')
@@ -72,7 +72,7 @@ test('destination search, filtering and sorting still work without a booking for
       ? page.getByRole('dialog')
       : page.locator('.filter-sidebar')
   await filters
-    .getByRole('checkbox', { name: 'Under 2,500,000 ₫', exact: true })
+    .getByRole('checkbox', { name: 'Boutique hotel', exact: true })
     .check()
   if (testInfo.project.name === 'mobile')
     await page.getByRole('button', { name: 'Show 1 results' }).click()
@@ -81,13 +81,13 @@ test('destination search, filtering and sorting still work without a booking for
   await page.getByRole('button', { name: 'Clear all', exact: true }).click()
   await page
     .getByRole('combobox', { name: 'Sort results' })
-    .selectOption('price-desc')
+    .selectOption('name-asc')
   await page.reload()
   await expect(
     page.getByRole('combobox', { name: 'Sort results' }),
-  ).toHaveValue('price-desc')
+  ).toHaveValue('name-asc')
   await expect(page.locator('.product-card h3').first()).toContainText(
-    'InterContinental',
+    'Anantara',
   )
   await page.goto('/search?q=no-such-destination-xyz')
   await expect(
@@ -98,7 +98,7 @@ test('destination search, filtering and sorting still work without a booking for
 test('saved ideas survive reload without requiring an account', async ({
   page,
 }) => {
-  await page.goto('/')
+  await page.goto('/search?collection=tours')
   await page
     .locator('.product-card')
     .first()
@@ -169,7 +169,12 @@ test('gallery, cruise formats and room enquiries remain usable', async ({
   await page
     .getByRole('button', { name: 'Day Cruise (6h)', exact: true })
     .click()
-  await expect(page.locator('.inquiry-price')).toContainText('1,650,000 ₫')
+  await expect(
+    page.getByRole('button', { name: 'Day Cruise (6h)', exact: true }),
+  ).toHaveAttribute('aria-pressed', 'true')
+  await expect(page.locator('.selected-option-name')).toContainText(
+    'Day Cruise',
+  )
   await page.locator('.gallery-tile-0').click()
   await page.getByRole('button', { name: 'Next photo' }).click()
   await expect(page.getByText('2 of 5', { exact: true })).toBeVisible()
@@ -267,6 +272,9 @@ test('public routes render with complete images and no runtime errors or overflo
   for (const path of paths) {
     await page.goto(path)
     await expect(page.locator('main')).toBeVisible()
+    expect(await page.locator('body').textContent(), path).not.toMatch(
+      /\b(?:prices?|pricing|currency|VND|USD|EUR|discount|quote)\b|[₫$€]/i,
+    )
     await page.evaluate(async () => {
       await document.fonts.ready
       await Promise.all(

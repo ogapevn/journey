@@ -1,4 +1,3 @@
-import { useTravel } from '../context/useTravel'
 import Icon from './Icon'
 import { Button } from './ui'
 
@@ -11,7 +10,6 @@ export default function ExperienceContent({
   selected,
   selectOption,
 }) {
-  const { money } = useTravel()
   const category = product.category
   const title =
     category === 'cruises'
@@ -48,7 +46,6 @@ export default function ExperienceContent({
                 aria-label="Overnight (2D1N)"
               >
                 Overnight (2D1N)
-                <small>From {money(detail.options[0].price)}</small>
               </button>
               <button
                 className={cruiseType === 'day' ? 'active' : ''}
@@ -56,7 +53,6 @@ export default function ExperienceContent({
                 aria-label="Day Cruise (6h)"
               >
                 Day Cruise (6h)
-                <small>From {money(detail.options[2].price)}</small>
               </button>
             </div>
           )}
@@ -104,10 +100,6 @@ export default function ExperienceContent({
               </p>
             </div>
             <div className="option-price">
-              <div>
-                <strong>{money(option.price)}</strong>
-                <small>{option.unit}</small>
-              </div>
               <Button
                 variant={selected.id === option.id ? 'primary' : 'outline'}
                 className="button-small"

@@ -1,4 +1,3 @@
-import { useTravel } from '../context/useTravel'
 import Icon from './Icon'
 
 export default function ActivityOptions({
@@ -10,7 +9,6 @@ export default function ActivityOptions({
   cruiseType,
   onCruiseChange,
 }) {
-  const { money } = useTravel()
   const rooms = product.category === 'hotels'
   return (
     <section
@@ -38,7 +36,7 @@ export default function ActivityOptions({
             onClick={() => onCruiseChange('overnight')}
             aria-label="Overnight (2D1N)"
           >
-            Overnight (2D1N)<small>From {money(detail.options[0].price)}</small>
+            Overnight (2D1N)
           </button>
           <button
             type="button"
@@ -47,7 +45,7 @@ export default function ActivityOptions({
             onClick={() => onCruiseChange('day')}
             aria-label="Day Cruise (6h)"
           >
-            Day Cruise (6h)<small>From {money(detail.options[2].price)}</small>
+            Day Cruise (6h)
           </button>
         </div>
       )}
@@ -66,11 +64,6 @@ export default function ActivityOptions({
               </span>
             </div>
             <div className="activity-option-action">
-              <div>
-                <small>Guide price from</small>
-                <strong>{money(option.price)}</strong>
-                <span>{option.unit}</span>
-              </div>
               <button
                 type="button"
                 className="activity-button activity-button-outline"

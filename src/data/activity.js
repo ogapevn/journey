@@ -23,7 +23,7 @@ export function getActivityContent(product, detail, cruiseType = 'overnight') {
     },
     important: [
       'Share your preferred dates, group size and any special requirements with our team.',
-      'Guide prices may vary with your dates and the services you choose. Please ask for a personalised quote.',
+      'Discuss your preferred services and any special requirements with our team.',
       'Confirm the final itinerary, meeting time, inclusions and any change or cancellation conditions directly with our team.',
     ],
   }

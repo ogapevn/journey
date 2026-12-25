@@ -6,7 +6,6 @@ import Link from './Link'
 import Icon from './Icon'
 import ContactChannels, { PhoneLink } from './ContactChannels'
 import { navigate } from '../hooks/useRoute'
-import { Modal } from './ui'
 
 export function Logo({ footer = false }) {
   return (
@@ -73,8 +72,7 @@ export function CategoryNav({ active, onChange, home = false }) {
 }
 
 export function Header({ active, home = false, detail = false }) {
-  const { wishlist, currency, dispatch } = useTravel()
-  const [settings, setSettings] = useState(false)
+  const { wishlist } = useTravel()
   const [searchQuery, setSearchQuery] = useState('')
   return (
     <>
@@ -111,20 +109,21 @@ export function Header({ active, home = false, detail = false }) {
             </form>
           )}
           <nav className="header-actions" aria-label="Explore and contact">
-            <button
-              className="nav-action desktop-only"
-              onClick={() => setSettings(true)}
-            >
-              {currency}{' '}
-              {currency === 'VND' ? '₫' : currency === 'USD' ? '$' : '€'}
-            </button>
+            {home && (
+              <span className="nav-action desktop-only home-language">
+                <Icon name="globe" />
+                English
+              </span>
+            )}
             <Link
               href="/wishlist"
               className="nav-action"
               aria-label={`Wishlist, ${wishlist.length} saved experiences`}
             >
               <Icon name="heart" />
-              <span className="nav-label">Saved ideas</span>
+              <span className="nav-label">
+                {home ? 'Wishlist' : 'Saved ideas'}
+              </span>
               <span className="count-badge">{wishlist.length}</span>
             </Link>
             <PhoneLink className="header-phone">
@@ -167,86 +166,62 @@ export function Header({ active, home = false, detail = false }) {
           </div>
         )}
       </header>
-      {settings && (
-        <Modal title="Display currency" onClose={() => setSettings(false)}>
-          <label className="form-label">
-            Currency
-            <select
-              value={currency}
-              onChange={(event) =>
-                dispatch({ type: 'currency', currency: event.target.value })
-              }
-            >
-              <option value="VND">Vietnamese Dong (₫)</option>
-              <option value="USD">US Dollar ($)</option>
-              <option value="EUR">Euro (€)</option>
-            </select>
-          </label>
-          <p className="fine-print">
-            USD and EUR guide prices are approximate. We’ll confirm your quote
-            directly in chat.
-          </p>
-          <button
-            className="button button-primary full-width"
-            onClick={() => setSettings(false)}
-          >
-            Save preferences
-          </button>
-        </Modal>
-      )}
     </>
   )
 }
 
-export function Footer({ compact = false }) {
-  const { currency, dispatch } = useTravel()
+export function Footer({ compact = false, home = false }) {
   const [year] = useState(() => new Date().getFullYear())
-  const currencyOptions = (
-    <>
-      <option value="VND">Vietnamese Dong (₫)</option>
-      <option value="USD">US Dollar ($)</option>
-      <option value="EUR">Euro (€)</option>
-    </>
-  )
   return (
-    <footer className={`site-footer ${compact ? 'compact-footer' : ''}`}>
+    <footer
+      className={`site-footer ${compact ? 'compact-footer' : ''} ${home ? 'home-footer' : ''}`}
+    >
       <div className="container">
         <div className="footer-grid">
           <div className="footer-preferences">
             <Logo footer />
-            <p className="footer-intro">
-              Vietnam travel ideas, shaped around you.
-            </p>
-            <PhoneLink />
-            <label>
-              Display currency
-              <select
-                aria-label="Footer currency"
-                value={currency}
-                onChange={(event) =>
-                  dispatch({ type: 'currency', currency: event.target.value })
-                }
-              >
-                {currencyOptions}
-              </select>
-            </label>
+            {home ? (
+              <label>
+                Language
+                <select aria-label="Footer language" defaultValue="en">
+                  <option value="en">English</option>
+                </select>
+              </label>
+            ) : (
+              <>
+                <p className="footer-intro">
+                  Vietnam travel ideas, shaped around you.
+                </p>
+                <PhoneLink />
+              </>
+            )}
           </div>
           <div>
-            <h3>Explore</h3>
-            <Link href="/search">All experiences</Link>
-            <Link href="/destinations">Destinations</Link>
-            <Link href="/wishlist">Saved ideas</Link>
+            <h3>{home ? 'Support' : 'Explore'}</h3>
+            {home ? (
+              <>
+                <Link href="/help">Help Center</Link>
+                <Link href="/contact">Contact</Link>
+              </>
+            ) : (
+              <>
+                <Link href="/search">All experiences</Link>
+                <Link href="/destinations">Destinations</Link>
+                <Link href="/wishlist">Saved ideas</Link>
+              </>
+            )}
           </div>
           <div>
-            <h3>Information</h3>
+            <h3>{home ? 'Company' : 'Information'}</h3>
             <Link href="/about">About Us</Link>
-            <Link href="/help">Help Center</Link>
+            {!home && <Link href="/help">Help Center</Link>}
             <Link href="/terms">Terms & Conditions</Link>
             <Link href="/privacy">Privacy Policy</Link>
           </div>
           <div>
             <h3>Plan with us</h3>
             <Link href="/contact">Contact our team</Link>
+            {home && <PhoneLink />}
             <ContactChannels compact />
           </div>
         </div>
@@ -254,20 +229,6 @@ export function Footer({ compact = false }) {
           <div className="footer-contact-mobile">
             <PhoneLink />
             <ContactChannels compact />
-          </div>
-          <div className="mobile-footer-preferences footer-preferences">
-            <label>
-              Display currency
-              <select
-                aria-label="Mobile footer currency"
-                value={currency}
-                onChange={(event) =>
-                  dispatch({ type: 'currency', currency: event.target.value })
-                }
-              >
-                {currencyOptions}
-              </select>
-            </label>
           </div>
           <div className="mobile-footer-links">
             <Link href="/about">About Us</Link>

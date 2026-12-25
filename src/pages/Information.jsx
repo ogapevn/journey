@@ -8,7 +8,7 @@ const faqs = [
   {
     question: 'How do I plan a trip with VietJourney?',
     answer:
-      'Explore the travel ideas, open an experience and share your wishes through WhatsApp or Zalo. Our team will help you discuss dates, an itinerary and a personalised quote.',
+      'Explore the travel ideas, open an experience and share your wishes through WhatsApp or Zalo. Our team will help you discuss dates, an itinerary and suitable experiences.',
   },
   {
     question: 'Can you tailor an itinerary for my group?',
@@ -16,9 +16,9 @@ const faqs = [
       'Tell us your destination, preferred dates, group size, children’s ages and interests. We can discuss the options directly with you.',
   },
   {
-    question: 'Are the prices on the website final?',
+    question: 'How can I learn more about an experience?',
     answer:
-      'Prices are guides for planning. Your dates, group size and chosen services can affect the quote. Please contact our team to confirm the details.',
+      'Open the experience page to explore its itinerary and services. Contact our team for details about your preferred dates and group.',
   },
   {
     question: 'Do I need an account?',
@@ -106,7 +106,7 @@ export function Contact() {
               <li>Share your destination, dates and group size.</li>
               <li>Talk through the itinerary and services with our team.</li>
               <li>
-                Confirm your personalised quote and arrangements directly.
+                Discuss your personalised itinerary and arrangements directly.
               </li>
             </ol>
           </div>
@@ -133,7 +133,7 @@ const documents = {
       ],
       [
         'Plan through conversation',
-        'We will discuss the itinerary, services and quote directly with you. You do not need an account or online checkout to get in touch.',
+        'We will discuss the itinerary and services directly with you. You do not need an account or online checkout to get in touch.',
       ],
     ],
   },
@@ -143,8 +143,8 @@ const documents = {
       'This website presents travel ideas and reference information to help you plan a trip with our team.',
     sections: [
       [
-        'Itineraries and guide prices',
-        'Displayed itineraries and prices are indicative. Please contact our team to confirm the services, dates, inclusions and personalised quote before making arrangements.',
+        'Suggested itineraries',
+        'Displayed itineraries are suggestions. Please contact our team to confirm the services, dates and inclusions before making arrangements.',
       ],
       [
         'Direct arrangements',

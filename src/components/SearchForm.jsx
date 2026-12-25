@@ -62,8 +62,7 @@ export function TravelersPicker({
         />
       )}
       <p className="fine-print">
-        Displayed prices are for adults. Contact us about children or special
-        accessibility requirements.
+        Contact us about children or special accessibility requirements.
       </p>
       <Button className="full-width" onClick={onClose}>
         Done
@@ -77,6 +76,7 @@ export default function SearchForm({
   hero = false,
   initial = {},
   compact = false,
+  collection,
 }) {
   const id = useId()
   const [query, setQuery] = useState(initial.q || '')
@@ -88,6 +88,7 @@ export default function SearchForm({
       onSubmit={(event) => {
         event.preventDefault()
         const params = new URLSearchParams()
+        if (collection === 'tours') params.set('collection', collection)
         if (query.trim()) params.set('q', query.trim())
         navigate(
           `${hero ? '/search' : `/${category}`}${params.size ? `?${params}` : ''}`,

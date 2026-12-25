@@ -55,7 +55,7 @@ function Description({ paragraphs }) {
 export default function Detail({ product }) {
   const detail = getDetail(product)
   const config = categoryById(product.category)
-  const { money, notify } = useTravel()
+  const { notify } = useTravel()
   const [cruiseType, setCruiseType] = useState(
     product.cruiseFormat || 'overnight',
   )
@@ -327,8 +327,8 @@ export default function Detail({ product }) {
                   'Yes. Share your dates, group size and interests with our team to discuss an itinerary that suits your trip.',
                 ],
                 [
-                  'Is the displayed price a final quote?',
-                  'Prices are guides for planning. Our team will confirm the services, availability and personalised quote directly with you.',
+                  'How can I find out more about this experience?',
+                  'Our team can explain the itinerary, services and available options directly with you.',
                 ],
                 [
                   'How do I get in touch?',
@@ -379,10 +379,7 @@ export default function Detail({ product }) {
         </section>
       </div>
       <div className="activity-mobile-bar">
-        <div>
-          <small>Guide price from</small>
-          <strong>{money(selected?.price ?? product.price)}</strong>
-        </div>
+        <span>Plan your experience</span>
         <a className="activity-button" href="#inquiry">
           Contact us
         </a>

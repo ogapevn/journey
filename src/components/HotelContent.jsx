@@ -1,4 +1,3 @@
-import { useTravel } from '../context/useTravel'
 import Icon from './Icon'
 import { Button } from './ui'
 
@@ -9,7 +8,6 @@ export default function HotelContent({
   selected,
   selectOption,
 }) {
-  const { money } = useTravel()
   return (
     <>
       <section className="content-panel about-property">
@@ -110,17 +108,6 @@ export default function HotelContent({
                 {index === 0 ? 'Breakfast included' : 'All-day Club dining'}
               </span>
               <div className="room-price">
-                <div>
-                  <small className="desktop-copy">
-                    Guide price per room / night
-                  </small>
-                  <div className="room-price-values">
-                    <strong>{money(option.price)}</strong>
-                  </div>
-                  <small className="mobile-only room-mobile-unit">
-                    per night
-                  </small>
-                </div>
                 <Button
                   className="button-small"
                   variant={selected.id === option.id ? 'primary' : 'outline'}

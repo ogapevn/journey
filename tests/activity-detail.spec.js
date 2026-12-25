@@ -67,11 +67,13 @@ test('description, FAQ and gallery controls can be expanded and dismissed', asyn
     page.getByRole('button', { name: 'Show less', exact: true }),
   ).toHaveAttribute('aria-expanded', 'true')
   await page
-    .getByText('Is the displayed price a final quote?', { exact: true })
+    .getByText('How can I find out more about this experience?', {
+      exact: true,
+    })
     .click()
   await expect(
     page.getByText(
-      'Prices are guides for planning. Our team will confirm the services, availability and personalised quote directly with you.',
+      'Our team can explain the itinerary, services and available options directly with you.',
     ),
   ).toBeVisible()
   await page
