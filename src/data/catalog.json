@@ -1,0 +1,513 @@
+{
+  "products": [
+    {
+      "id": "la-siesta-classic-ma-may",
+      "category": "hotels",
+      "title": "La Siesta Classic Ma May",
+      "location": "Hanoi",
+      "classification": "5-star hotel",
+      "description": "Free breakfast · Rooftop bar · Spa",
+      "price": 2450000,
+      "unit": "per room / night",
+      "rating": 4.9,
+      "reviews": 1840,
+      "image": "/images/0d59e097fd46.png",
+      "alt": "La Siesta Classic Ma May boutique hotel in Hanoi",
+      "duration": "",
+      "imageWidth": 1200,
+      "imageHeight": 896
+    },
+    {
+      "id": "hyatt-regency-danang-resort",
+      "category": "hotels",
+      "title": "Hyatt Regency Danang Resort",
+      "location": "Da Nang",
+      "classification": "5-star resort",
+      "description": "Private beach · Infinity pool · Kids club",
+      "price": 4680000,
+      "unit": "per room / night",
+      "rating": 4.8,
+      "reviews": 2310,
+      "image": "/images/42927198f1b5.png",
+      "alt": "Hyatt Regency Danang Resort infinity pool overlooking My Khe Beach",
+      "duration": "",
+      "imageWidth": 1200,
+      "imageHeight": 896
+    },
+    {
+      "id": "anantara-hoi-an-resort",
+      "category": "hotels",
+      "title": "Anantara Hoi An Resort",
+      "location": "Hoi An",
+      "classification": "5-star resort",
+      "description": "Riverfront garden · Pool · Free bikes",
+      "price": 3890000,
+      "unit": "per room / night",
+      "rating": 4.9,
+      "reviews": 1420,
+      "image": "/images/4d77e6078dd0.png",
+      "alt": "Anantara Hoi An Resort along the Thu Bon River",
+      "duration": "",
+      "imageWidth": 1200,
+      "imageHeight": 896
+    },
+    {
+      "id": "jw-marriott-phu-quoc-emerald-bay",
+      "category": "hotels",
+      "title": "JW Marriott Phu Quoc Emerald Bay",
+      "location": "Phu Quoc",
+      "classification": "5-star resort",
+      "description": "Khem Beachfront · Spa · Water sports",
+      "price": 6200000,
+      "unit": "per room / night",
+      "rating": 4.9,
+      "reviews": 1950,
+      "image": "/images/b58fc007800b.png",
+      "alt": "JW Marriott Phu Quoc Emerald Bay beachfront villa",
+      "duration": "",
+      "imageWidth": 1200,
+      "imageHeight": 896
+    },
+    {
+      "id": "ambassador-signature-cruise",
+      "category": "cruises",
+      "title": "Ambassador Signature Cruise",
+      "location": "Ha Long Bay · Sung Sot Cave",
+      "classification": "",
+      "description": "2 days · 1 night · Balcony suite · All meals & kayaking",
+      "price": 4290000,
+      "unit": "per person",
+      "rating": 4.9,
+      "reviews": 1620,
+      "image": "/images/e09116ea1127.png",
+      "alt": "Ambassador Signature Cruise in Ha Long Bay",
+      "duration": "2 days · 1 night",
+      "imageWidth": 1200,
+      "imageHeight": 896
+    },
+    {
+      "id": "orchid-trendy-luxury-cruise",
+      "category": "cruises",
+      "title": "Orchid Trendy Luxury Cruise",
+      "location": "Lan Ha Bay · Cat Ba Island",
+      "classification": "",
+      "description": "2 days · 1 night · Ocean view cabin · Jacuzzi & bamboo boat",
+      "price": 3850000,
+      "unit": "per person",
+      "rating": 4.8,
+      "reviews": 980,
+      "image": "/images/e989474e0bd8.png",
+      "alt": "Orchid Trendy Cruise anchored in Lan Ha Bay",
+      "duration": "2 days · 1 night",
+      "imageWidth": 1200,
+      "imageHeight": 896
+    },
+    {
+      "id": "dragon-legend-heritage-junk",
+      "category": "cruises",
+      "title": "Dragon Legend Heritage Junk",
+      "location": "Bai Tu Long Bay · Vung Vieng",
+      "classification": "",
+      "description": "3 days · 2 nights · Teak cabin · Tai Chi & fishing village",
+      "price": 5900000,
+      "unit": "per person",
+      "rating": 4.9,
+      "reviews": 740,
+      "image": "/images/ddc622c96f5c.png",
+      "alt": "Dragon Legend wooden junk boat in Bai Tu Long Bay",
+      "duration": "3 days · 2 nights",
+      "imageWidth": 1200,
+      "imageHeight": 896
+    },
+    {
+      "id": "mekong-eyes-classic-sampan",
+      "category": "cruises",
+      "title": "Mekong Eyes Classic Sampan",
+      "location": "Mekong Delta · Can Tho",
+      "classification": "",
+      "description": "2 days · 1 night · Riverside cabin · Floating market tour",
+      "price": 3450000,
+      "unit": "per person",
+      "rating": 4.7,
+      "reviews": 615,
+      "image": "/images/29e084b3d9bb.png",
+      "alt": "Mekong Eyes sampan cruising Cai Rang Floating Market",
+      "duration": "2 days · 1 night",
+      "imageWidth": 1200,
+      "imageHeight": 896
+    },
+    {
+      "id": "noi-bai-airport-hanoi-old-quarter",
+      "category": "transportation",
+      "title": "Noi Bai Airport → Hanoi Old Quarter",
+      "location": "Airport Transfer · Sedan",
+      "classification": "",
+      "description": "~45 mins · Private service",
+      "price": 380000,
+      "unit": "per vehicle",
+      "rating": null,
+      "reviews": 0,
+      "image": "/images/696a60bf77c4.png",
+      "alt": "Private sedan airport transfer at Noi Bai Airport Hanoi",
+      "duration": "~45 mins · Private service",
+      "imageWidth": 1200,
+      "imageHeight": 896
+    },
+    {
+      "id": "da-nang-airport-hoi-an",
+      "category": "transportation",
+      "title": "Da Nang Airport → Hoi An",
+      "location": "Private Car · MPV",
+      "classification": "",
+      "description": "~50 mins · Private service",
+      "price": 420000,
+      "unit": "per vehicle",
+      "rating": null,
+      "reviews": 0,
+      "image": "/images/0745122d64f2.png",
+      "alt": "Private MPV transfer between Da Nang Airport and Hoi An",
+      "duration": "~50 mins · Private service",
+      "imageWidth": 1200,
+      "imageHeight": 896
+    },
+    {
+      "id": "hanoi-sa-pa-by-sleeper-bus",
+      "category": "transportation",
+      "title": "Hanoi → Sa Pa by sleeper bus",
+      "location": "Intercity Bus · VIP Cabin",
+      "classification": "",
+      "description": "~5.5 hours · Shared service",
+      "price": 450000,
+      "unit": "per person",
+      "rating": null,
+      "reviews": 0,
+      "image": "/images/26df74e89692.png",
+      "alt": "VIP cabin sleeper bus on mountain road to Sa Pa",
+      "duration": "~5.5 hours · Shared service",
+      "imageWidth": 1200,
+      "imageHeight": 896
+    },
+    {
+      "id": "hue-da-nang-by-train",
+      "category": "transportation",
+      "title": "Hue → Da Nang by train",
+      "location": "Scenic Rail · Soft Seat",
+      "classification": "",
+      "description": "~2.5 hours · Shared service",
+      "price": 240000,
+      "unit": "per person",
+      "rating": null,
+      "reviews": 0,
+      "image": "/images/5f8f558fc662.png",
+      "alt": "Scenic Reunification Express train along Hai Van Pass from Hue to Da Nang",
+      "duration": "~2.5 hours · Shared service",
+      "imageWidth": 1200,
+      "imageHeight": 896
+    },
+    {
+      "id": "sun-world-ba-na-hills",
+      "category": "attractions",
+      "title": "Sun World Ba Na Hills",
+      "location": "Da Nang",
+      "classification": "",
+      "description": "Cable car & Golden Bridge entry",
+      "price": 900000,
+      "unit": "per person",
+      "rating": 4.8,
+      "reviews": 5810,
+      "image": "/images/799f1664447c.png",
+      "alt": "Golden Bridge at Sun World Ba Na Hills in Da Nang",
+      "duration": "",
+      "imageWidth": 1200,
+      "imageHeight": 896
+    },
+    {
+      "id": "vinwonders-phu-quoc",
+      "category": "attractions",
+      "title": "VinWonders Phu Quoc",
+      "location": "Phu Quoc",
+      "classification": "",
+      "description": "Full-day theme park & aquarium pass",
+      "price": 950000,
+      "unit": "per person",
+      "rating": 4.7,
+      "reviews": 3240,
+      "image": "/images/dd047377f5f7.png",
+      "alt": "Fairytale castle and plaza at VinWonders Phu Quoc",
+      "duration": "",
+      "imageWidth": 1200,
+      "imageHeight": 896
+    },
+    {
+      "id": "sun-world-fansipan-legend",
+      "category": "attractions",
+      "title": "Sun World Fansipan Legend",
+      "location": "Sa Pa",
+      "classification": "",
+      "description": "Round-trip cable car & peak pass",
+      "price": 850000,
+      "unit": "per person",
+      "rating": 4.9,
+      "reviews": 2670,
+      "image": "/images/0c7d02a5a28a.png",
+      "alt": "Cable car ascending to Sun World Fansipan Legend in Sa Pa",
+      "duration": "",
+      "imageWidth": 1200,
+      "imageHeight": 896
+    },
+    {
+      "id": "hue-imperial-city",
+      "category": "attractions",
+      "title": "Hue Imperial City",
+      "location": "Hue",
+      "classification": "",
+      "description": "Skip-the-line heritage complex ticket",
+      "price": 200000,
+      "unit": "per person",
+      "rating": 4.8,
+      "reviews": 4110,
+      "image": "/images/ea847807b087.png",
+      "alt": "Meridian Gate of Hue Imperial City",
+      "duration": "",
+      "imageWidth": 896,
+      "imageHeight": 1200
+    }
+  ],
+  "details": {
+    "hotels": {
+      "title": "InterContinental Danang Sun Peninsula Resort",
+      "images": [
+        "/images/42927198f1b5.png",
+        "/images/116185ca9068.png",
+        "/images/4d77e6078dd0.png",
+        "/images/b58fc007800b.png",
+        "/images/1300eaef746a.png"
+      ],
+      "options": [
+        {
+          "name": "Resort Classic Ocean View Room",
+          "description": "",
+          "price": 6450000,
+          "image": "/images/42927198f1b5.png"
+        },
+        {
+          "name": "Son Tra Terrace Suite · Club Lounge",
+          "description": "",
+          "price": 8950000,
+          "image": "/images/b58fc007800b.png"
+        }
+      ],
+      "sections": [
+        {
+          "title": "About this property",
+          "paragraphs": [
+            "Nestled in the hills of the Monkey Mountain nature reserve on Son Tra Peninsula, InterContinental Danang Sun Peninsula Resort overlooks a private 700-meter sandy bay. Designed by Bill Bensley, the resort pairs traditional Vietnamese architectural motifs with terraced oceanfront suites, a world-class spa, and direct cable-tram access to the beach.",
+            "Private Bay",
+            "700m secluded beach",
+            "Daily Breakfast",
+            "Included at Citron",
+            "Airport Transfer",
+            "30 min from Da Nang (DAD)"
+          ],
+          "items": []
+        },
+        {
+          "title": "Popular amenities",
+          "paragraphs": [],
+          "items": []
+        },
+        {
+          "title": "Choose your room",
+          "paragraphs": [],
+          "items": [
+            "check_circle Breakfast included for 2 guests",
+            "check_circle Free cancellation before May 12, 2026",
+            "check_circle Breakfast, afternoon tea & evening cocktails",
+            "check_circle Free cancellation before May 12, 2026"
+          ]
+        },
+        {
+          "title": "Location & house policies",
+          "paragraphs": [],
+          "items": []
+        },
+        {
+          "title": "Exceptional guest rating",
+          "paragraphs": [
+            "Based on 1,240 verified VietJourney stays",
+            "“The ocean view from the terraced balcony at sunrise was unforgettable. Staff arranged our private airport transfer seamlessly.”",
+            "“Private bay is spotless and calm for kids. Breakfast in the Citron booths overlooking Son Tra is worth waking up early for.”"
+          ],
+          "items": []
+        }
+      ]
+    },
+    "cruises": {
+      "title": "Orchid Classic Cruise — Ha Long & Lan Ha Bay",
+      "images": [
+        "/images/e09116ea1127.png",
+        "/images/e989474e0bd8.png",
+        "/images/ddc622c96f5c.png",
+        "/images/b3ed8f06b7cf.png",
+        "/images/acb5caae8910.png"
+      ],
+      "options": [
+        {
+          "name": "Suite Balcony Cabin (Upper Deck)",
+          "description": "36 m² · Double or Twin · All 4 gourmet meals, kayaking & Tai Chi included",
+          "price": 4290000,
+          "image": null
+        },
+        {
+          "name": "Executive Suite with Jacuzzi",
+          "description": "48 m² · King bed · Panoramic bow terrace + private butler service",
+          "price": 5850000,
+          "image": null
+        },
+        {
+          "name": "Standard Day Cruise Pass (6 Hours)",
+          "description": "10:00 – 16:00 · Seafood buffet lunch, kayaking at Dark & Bright Cave, sunset tea",
+          "price": 1650000,
+          "image": null
+        },
+        {
+          "name": "VIP Sundeck & Hanoi Limousine Package",
+          "description": "Includes round-trip Hanoi Old Quarter limousine transfer + reserved sun lounger",
+          "price": 2390000,
+          "image": null
+        }
+      ],
+      "sections": [
+        {
+          "title": "Choose cruise format",
+          "paragraphs": [
+            "Select overnight cabin stays or a same-day bay excursion",
+            "36 m² · Double or Twin · All 4 gourmet meals, kayaking & Tai Chi included",
+            "48 m² · King bed · Panoramic bow terrace + private butler service",
+            "10:00 – 16:00 · Seafood buffet lunch, kayaking at Dark & Bright Cave, sunset tea",
+            "Includes round-trip Hanoi Old Quarter limousine transfer + reserved sun lounger"
+          ],
+          "items": []
+        },
+        {
+          "title": "Highlights & sailing route",
+          "paragraphs": [],
+          "items": [
+            "check_circle Sail the quieter emerald lagoons of Lan Ha Bay",
+            "check_circle Kayak and bamboo boat through Dark & Bright Cave",
+            "check_circle Private balcony & bathtub in every overnight suite",
+            "check_circle Sunset cooking class & morning Tai Chi on sundeck"
+          ]
+        },
+        {
+          "title": "Itinerary",
+          "paragraphs": [
+            "11:30 Check-in at Tuan Chau Pier. Enjoy a welcome drink and Vietnamese set lunch while cruising past Con Vit islet. Afternoon swimming and kayaking at Ba Trai Dao, followed by a sunset happy hour and candlelit dinner.",
+            "06:30 Tai Chi on the upper deck with tea and pastries. Visit Dark & Bright Cave by bamboo rowboat, return for brunch at 09:30, and disembark at 11:30."
+          ],
+          "items": []
+        },
+        {
+          "title": "What's included",
+          "paragraphs": [],
+          "items": [
+            "check Luxury en-suite cabin with ocean balcony",
+            "check All meals onboard (1 lunch, 1 dinner, 1 breakfast, 1 brunch)",
+            "check Bay sightseeing fees & kayaking equipment",
+            "close Drinks ordered at the bar & spa treatments",
+            "close Hanoi limousine shuttle (optional add-on)"
+          ]
+        }
+      ]
+    },
+    "transportation": {
+      "title": "Da Nang Airport (DAD) to Hoi An Ancient Town Transfer",
+      "images": [
+        "/images/0745122d64f2.png",
+        "/images/696a60bf77c4.png",
+        "/images/116185ca9068.png",
+        "/images/2e35b37cb7e5.png"
+      ],
+      "options": [
+        {
+          "name": "Private 4-Seater Sedan",
+          "description": "Up to 3 passengers · 3 standard suitcases · Door-to-door hotel drop-off",
+          "price": 350000,
+          "image": null
+        },
+        {
+          "name": "Private 7-Seater SUV (Fortuner / Innova)",
+          "description": "Up to 5 passengers · 5 standard suitcases · Extra legroom",
+          "price": 450000,
+          "image": null
+        },
+        {
+          "name": "Shared Express Shuttle Seat",
+          "description": "Departs hourly 07:00 – 22:00 · 1 suitcase + 1 carry-on per passenger",
+          "price": 145000,
+          "image": null
+        }
+      ],
+      "sections": [
+        {
+          "title": "Select your vehicle",
+          "paragraphs": [
+            "Up to 3 passengers · 3 standard suitcases · Door-to-door hotel drop-off",
+            "Up to 5 passengers · 5 standard suitcases · Extra legroom",
+            "Departs hourly 07:00 – 22:00 · 1 suitcase + 1 carry-on per passenger"
+          ],
+          "items": []
+        },
+        {
+          "title": "Pickup & baggage details",
+          "paragraphs": [
+            "Your driver waits outside International or Domestic Arrivals holding a VietJourney name board. Up to 90 minutes free waiting time for flight delays.",
+            "All tolls, fuel, and airport parking fees are included. Complimentary child safety seat available on request during checkout."
+          ],
+          "items": []
+        }
+      ]
+    },
+    "attractions": {
+      "title": "Sun World Ba Na Hills & Golden Bridge Admission Ticket",
+      "images": [
+        "/images/799f1664447c.png",
+        "/images/0c7d02a5a28a.png",
+        "/images/116185ca9068.png",
+        "/images/955896afb4c0.png"
+      ],
+      "options": [
+        {
+          "name": "Standard Admission + Round-Trip Cable Car",
+          "description": "Includes Golden Bridge, French Village, Le Jardin D'Amour & Fantasy Park rides",
+          "price": 900000,
+          "image": null
+        },
+        {
+          "name": "Admission + International Buffet Lunch Combo",
+          "description": "Full cable car access + 70+ dish Vietnamese & international buffet lunch",
+          "price": 1250000,
+          "image": null
+        }
+      ],
+      "sections": [
+        {
+          "title": "Choose your ticket package",
+          "paragraphs": [
+            "Includes Golden Bridge, French Village, Le Jardin D'Amour & Fantasy Park rides",
+            "Full cable car access + 70+ dish Vietnamese & international buffet lunch"
+          ],
+          "items": []
+        },
+        {
+          "title": "What to expect",
+          "paragraphs": [
+            "Ride one of the world’s longest non-stop single-track cable cars up 1,487 meters above sea level to Sun World Ba Na Hills. Walk across the iconic Golden Bridge, explore European-style squares in the French Village, and enjoy cool mountain air overlooking Da Nang’s coastline."
+          ],
+          "items": []
+        }
+      ]
+    }
+  },
+  "hero": "/images/acb5caae8910.png"
+}

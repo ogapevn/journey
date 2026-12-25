@@ -1,0 +1,617 @@
+/* Contact-led catalogue. Keep the supplied typography and colour palette. */
+:root {
+  --whatsapp: #087b4b;
+  --zalo: #0868d7;
+}
+.phone-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.phone-link svg,
+.contact-channel svg {
+  flex-shrink: 0;
+}
+.header-contact {
+  min-height: 38px;
+  padding: 8px 18px;
+}
+.header-actions {
+  gap: 20px;
+}
+.header-phone {
+  font-size: 14px;
+}
+.contact-channels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.contact-channel {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 10px 14px;
+  border-radius: 999px;
+  font-family: 'Instrument Sans', sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+  color: white;
+}
+.channel-whatsapp {
+  background: var(--whatsapp);
+}
+.channel-zalo {
+  background: var(--zalo);
+}
+.channel-messenger {
+  background: #e7ebf1;
+  color: #778295;
+}
+.contact-channel:disabled {
+  opacity: 0.7;
+  cursor: default;
+}
+.contact-channel:not(:disabled):hover {
+  filter: brightness(0.92);
+}
+.contact-channel:focus-visible,
+.phone-link:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: 4px;
+}
+.contact-channels-compact {
+  flex-wrap: nowrap;
+}
+.contact-channels-compact .contact-channel {
+  width: 46px;
+  height: 46px;
+  padding: 11px;
+}
+.contact-channels-compact .contact-channel span {
+  display: none;
+}
+.contact-dock {
+  position: fixed;
+  z-index: 40;
+  right: 24px;
+  bottom: 24px;
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: white;
+  box-shadow: 0 5px 24px #1a2b4926;
+}
+.contact-dock .contact-channels {
+  flex-direction: column;
+}
+body:has(.inquiry-panel) .contact-dock {
+  display: none;
+}
+.catalogue-search {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  background: white;
+  box-shadow: 0 2px 6px #1a2b4910;
+}
+.catalogue-search-field {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding: 8px 16px;
+  background: var(--surface);
+  border-radius: 16px;
+  color: var(--navy);
+}
+.catalogue-search-field > .catalogue-query-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+.catalogue-search input {
+  width: 100%;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  font-size: 14px;
+  line-height: 22px;
+  outline-offset: 4px;
+}
+.catalogue-search .button {
+  align-self: center;
+}
+.hero-catalogue-search {
+  width: min(100%, 760px);
+  margin: 32px auto 0;
+  border-radius: 999px;
+  text-align: left;
+}
+.hero-catalogue-search .catalogue-search-field {
+  background: transparent;
+}
+.home-booking .catalogue-search {
+  margin-top: 16px;
+}
+.card-guide-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--muted);
+}
+.guide-price-label {
+  display: block;
+  font-family: 'Instrument Sans', sans-serif;
+  font-size: 11px;
+  line-height: 16px;
+  color: var(--muted);
+}
+.card-content .card-cancellation {
+  color: var(--muted);
+}
+.trip-contact-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding-block: 48px;
+}
+.trip-contact-banner p {
+  margin-top: 8px;
+  color: var(--muted);
+}
+.inquiry-panel {
+  position: sticky;
+  top: 124px;
+  align-self: start;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+  scroll-margin-top: 140px;
+}
+.detail-layout > .inquiry-panel {
+  grid-column: span 4;
+}
+.detail-page .inquiry-panel h2 {
+  font-size: 22px;
+  line-height: 30px;
+}
+.detail-page .inquiry-panel > p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 21px;
+}
+.inquiry-price {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 7px;
+}
+.inquiry-price > small {
+  flex-basis: 100%;
+  font-size: 12px;
+  line-height: 18px;
+  color: var(--muted);
+}
+.inquiry-price > strong {
+  font-family: var(--heading);
+  font-size: 28px;
+  line-height: 38px;
+}
+.inquiry-price > span {
+  font-size: 12px;
+  color: var(--muted);
+}
+.inquiry-price .selected-option-name {
+  flex-basis: 100%;
+  font-size: 12px;
+  line-height: 18px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+.inquiry-panel form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.inquiry-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 10px;
+}
+.inquiry-panel .form-label {
+  margin: 0;
+  font-size: 12px;
+  line-height: 18px;
+  min-width: 0;
+}
+.inquiry-panel input,
+.inquiry-panel textarea {
+  min-width: 0;
+  width: 100%;
+  font-size: 14px;
+  line-height: 20px;
+  padding: 10px;
+}
+.inquiry-panel input[type='date'] {
+  min-height: 42px;
+}
+.inquiry-panel .contact-channels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.inquiry-panel .channel-messenger {
+  grid-column: 1 / -1;
+}
+.inquiry-panel .contact-channel {
+  padding-inline: 8px;
+}
+.copy-inquiry {
+  font-size: 12px;
+  line-height: 18px;
+  align-self: flex-start;
+}
+.inquiry-note {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 18px;
+}
+.inquiry-how-it-works {
+  margin-top: 28px;
+}
+.inquiry-how-it-works h2 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+.inquiry-how-it-works ol {
+  padding-left: 20px;
+  line-height: 26px;
+  color: var(--muted);
+}
+.detail-page .room-section-heading h2 {
+  font-size: 24px;
+  line-height: 32px;
+}
+.detail-page .room-card .button,
+.detail-page .option-price .button {
+  white-space: normal;
+  text-align: center;
+}
+.detail-page .room-card .button {
+  max-width: 176px;
+}
+.gallery-single > .gallery-tile-0 {
+  grid-column: 1 / -1;
+}
+.gallery-single > .gallery-column {
+  display: none;
+}
+.mobile-inquiry-bar {
+  display: none;
+}
+.footer-intro {
+  font-size: 14px;
+  line-height: 20px;
+  color: #b6c7ec;
+}
+.site-footer .phone-link {
+  color: #fff;
+}
+.site-footer .contact-channels {
+  margin-top: 8px;
+}
+.site-footer > .container {
+  padding-bottom: 100px;
+}
+.footer-contact-mobile {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+.document-page > section {
+  margin-block: 28px;
+}
+.document-page > section p {
+  color: var(--muted);
+  margin-top: 10px;
+  line-height: 26px;
+}
+.utility-page > .product-grid {
+  margin-top: 28px;
+}
+@media (max-width: 1023px) and (min-width: 768px) {
+  .detail-layout > .inquiry-panel {
+    grid-column: span 12;
+    position: static;
+  }
+  .detail-layout > .detail-content {
+    grid-column: span 12;
+  }
+}
+@media (max-width: 767px) {
+  .header-actions {
+    gap: 12px;
+  }
+  .header-contact {
+    min-height: 34px;
+    font-size: 12px;
+    line-height: 18px;
+    padding: 8px 12px;
+  }
+  .header-phone svg {
+    width: 20px;
+    height: 20px;
+  }
+  .header-actions .count-badge {
+    display: none;
+  }
+  .contact-dock {
+    display: none;
+  }
+  .contact-dock .contact-channels {
+    flex-direction: row;
+    gap: 6px;
+  }
+  .contact-dock .contact-channel {
+    width: 44px;
+    height: 44px;
+  }
+  .catalogue-search {
+    flex-direction: column;
+    gap: 8px;
+    border-radius: 20px;
+    padding: 10px;
+  }
+  .catalogue-search .button {
+    width: 100%;
+  }
+  .catalogue-search-field {
+    padding: 8px;
+  }
+  .hero-catalogue-search {
+    margin-top: 24px;
+  }
+  .hero h1 {
+    font-size: 30px;
+    line-height: 38px;
+  }
+  .hero-content {
+    padding-block: 32px;
+  }
+  .hero {
+    height: auto;
+    min-height: 390px;
+  }
+  .home-booking {
+    padding-top: 16px;
+  }
+  .product-card .card-price-action {
+    min-width: 0;
+  }
+  .product-card .card-guide-note {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .product-card .card-price {
+    grid-column: 1;
+    grid-row: 2;
+  }
+  .product-card .guide-price-label {
+    display: none;
+  }
+  .product-card .card-price-action > .button {
+    grid-row: 1 / 3;
+  }
+  .trip-contact-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-block: 32px;
+  }
+  .detail-page .detail-actions {
+    position: static;
+  }
+  .detail-page .detail-actions .button {
+    min-height: 34px;
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+  .detail-page .detail-heading {
+    flex-direction: column;
+    gap: 12px;
+  }
+  .detail-page .detail-heading h1 {
+    font-size: 22px;
+    line-height: 30px;
+  }
+  .detail-page .detail-heading {
+    order: 0;
+  }
+  .detail-page .detail-gallery {
+    order: 1;
+  }
+  .detail-page .detail-layout {
+    order: 2;
+  }
+  .detail-page .detail-layout,
+  .detail-page .detail-content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .detail-page .detail-layout > .inquiry-panel {
+    width: 100%;
+    position: static;
+    margin-top: 8px;
+  }
+  .detail-page .detail-content > .content-panel {
+    display: block;
+  }
+  .detail-page .detail-content > .mobile-experience-info {
+    display: none;
+  }
+  .detail-page .content-panel h2,
+  .detail-page .room-section-heading h2 {
+    font-size: 20px;
+    line-height: 28px;
+  }
+  .detail-page .about-property .property-highlights {
+    display: none;
+  }
+  .detail-page .room-content > .success.mobile-room-success {
+    display: flex;
+  }
+  .detail-page .room-content > .desktop-room-success {
+    display: none;
+  }
+  .detail-page .option-card {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    padding: 16px;
+  }
+  .detail-page .option-card:not(:first-of-type) {
+    display: flex;
+  }
+  .detail-page .option-price {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+  }
+  .detail-page .option-price .button {
+    display: inline-flex;
+    max-width: 150px;
+  }
+  .detail-page .option-card p {
+    display: block;
+    font-size: 12px;
+    line-height: 18px;
+  }
+  .detail-page .option-card p.mobile-only {
+    display: none;
+  }
+  .detail-page .cruise-tabs {
+    border-radius: 16px;
+  }
+  .detail-page .cruise-tabs button {
+    min-height: 0;
+  }
+  .detail-page .amenities {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .detail-page .location-policies {
+    grid-template-columns: 1fr;
+  }
+  .detail-page .check-grid,
+  .detail-page .info-grid,
+  .detail-page .inclusions,
+  .detail-page .visitor-info {
+    grid-template-columns: 1fr;
+  }
+  .detail-page .inquiry-panel .contact-channel {
+    font-size: 14px;
+  }
+  .mobile-inquiry-bar {
+    position: fixed;
+    z-index: 45;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    gap: 12px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px max(12px, env(safe-area-inset-bottom));
+    border-top: 1px solid var(--border);
+    background: white;
+  }
+  .mobile-inquiry-bar small {
+    display: block;
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 16px;
+  }
+  .mobile-inquiry-bar strong {
+    font-family: var(--heading);
+    font-size: 18px;
+    line-height: 24px;
+  }
+  .mobile-inquiry-bar .button {
+    min-height: 42px;
+    padding-inline: 20px;
+  }
+  .footer-contact-mobile .contact-channels {
+    margin: 0;
+  }
+  .site-footer > .container {
+    padding-bottom: 100px;
+  }
+  .site-footer.compact-footer .mobile-footer-links {
+    margin-top: 20px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+@media (max-width: 767px) {
+  .product-card .card-bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+  .product-card .card-price-action {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+  .product-card .card-guide-note {
+    align-self: flex-start;
+  }
+  .product-card .card-price {
+    margin-left: 0;
+    text-align: left;
+  }
+  .detail-page .detail-actions .save-with-label {
+    width: auto;
+    height: 34px;
+    padding: 8px 12px;
+  }
+  .detail-page .detail-actions > .button:last-child {
+    display: inline-flex;
+  }
+  .detail-page .detail-badges {
+    height: auto;
+    flex-wrap: wrap;
+  }
+  .detail-page .detail-badges .badge {
+    display: inline-flex;
+  }
+  .detail-page.detail-cruises .detail-content .option-card {
+    display: flex;
+  }
+  .detail-page.detail-cruises .option-card .option-price {
+    display: flex;
+  }
+}

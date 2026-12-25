@@ -1,0 +1,770 @@
+{
+  "cruise_search_results_desktop": {
+    "e09116ea1127": {
+      "title": "Ambassador Signature Cruise",
+      "location": "Ha Long Bay · Sung Sot Cave",
+      "classification": "",
+      "paragraphs": [
+        "2 days · 1 night · Balcony suite · All meals, kayaking & Titov Island"
+      ],
+      "badge": "Overnight Cruise",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.9",
+      "reviews": "(1,620)"
+    },
+    "e989474e0bd8": {
+      "title": "Orchid Trendy Luxury Cruise",
+      "location": "Lan Ha Bay · Cat Ba Island",
+      "classification": "",
+      "paragraphs": [
+        "2 days · 1 night · Ocean view balcony · Jacuzzi & bamboo boat ride"
+      ],
+      "badge": "Overnight Cruise",
+      "badgeTone": "navy",
+      "cancellation": "Free cancellation up to 7 days prior",
+      "rating": "4.8",
+      "reviews": "(980)"
+    },
+    "ddc622c96f5c": {
+      "title": "Dragon Legend Heritage Junk",
+      "location": "Bai Tu Long Bay · Vung Vieng",
+      "classification": "",
+      "paragraphs": [
+        "3 days · 2 nights · Teakwood cabin · Floating fishing village & Tai Chi"
+      ],
+      "badge": "Overnight Cruise",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.9",
+      "reviews": "(740)"
+    },
+    "29e084b3d9bb": {
+      "title": "Mekong Eyes Classic Sampan",
+      "location": "Mekong Delta · Can Tho",
+      "classification": "",
+      "paragraphs": [
+        "2 days · 1 night · Riverside cabin · Cai Rang Floating Market morning tour"
+      ],
+      "badge": "Day & Overnight",
+      "badgeTone": "blue",
+      "cancellation": "",
+      "rating": "4.7",
+      "reviews": "(615)"
+    }
+  },
+  "cruise_search_results_mobile": {
+    "e09116ea1127": {
+      "title": "Ambassador Signature Cruise",
+      "location": "Ha Long Bay · Sung Sot Cave",
+      "classification": "",
+      "paragraphs": ["2 days · 1 night · Balcony suite"],
+      "badge": "Overnight Cruise",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.9",
+      "reviews": "(1,620)"
+    },
+    "e989474e0bd8": {
+      "title": "Orchid Trendy Luxury Cruise",
+      "location": "Lan Ha Bay · Cat Ba Island",
+      "classification": "",
+      "paragraphs": ["2 days · 1 night · Ocean view cabin"],
+      "badge": "Overnight Cruise",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.8",
+      "reviews": "(980)"
+    },
+    "ddc622c96f5c": {
+      "title": "Dragon Legend Heritage Junk",
+      "location": "Bai Tu Long Bay · Vung Vieng",
+      "classification": "",
+      "paragraphs": ["3 days · 2 nights · Teak cabin"],
+      "badge": "Overnight Cruise",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.9",
+      "reviews": "(740)"
+    },
+    "29e084b3d9bb": {
+      "title": "Mekong Eyes Classic Sampan",
+      "location": "Mekong Delta · Can Tho",
+      "classification": "",
+      "paragraphs": ["2 days · 1 night · Riverside cabin"],
+      "badge": "Day & Overnight",
+      "badgeTone": "blue",
+      "cancellation": "",
+      "rating": "4.7",
+      "reviews": "(615)"
+    }
+  },
+  "sell_hotels_search_results_desktop": {
+    "42927198f1b5": {
+      "title": "Hyatt Regency Danang Resort & Spa",
+      "location": "Da Nang · Non Nuoc Beach",
+      "classification": "5-star resort",
+      "paragraphs": [
+        "Private beachfront · 5 outdoor pools · Free breakfast · Spa"
+      ],
+      "badge": "Bestseller",
+      "badgeTone": "navy",
+      "cancellation": "Free cancellation until May 12",
+      "rating": "4.8",
+      "reviews": "(2,310)"
+    },
+    "4d77e6078dd0": {
+      "title": "Anantara Hoi An Resort",
+      "location": "Hoi An · Thu Bon Riverfront",
+      "classification": "5-star resort",
+      "paragraphs": [
+        "Colonial-style suites · Riverside pool · Free bicycles · Breakfast included"
+      ],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "Free cancellation until May 11",
+      "rating": "4.9",
+      "reviews": "(1,420)"
+    },
+    "0d59e097fd46": {
+      "title": "La Siesta Classic Ma May",
+      "location": "Hanoi · Old Quarter",
+      "classification": "5-star hotel",
+      "paragraphs": [
+        "5-min walk to Hoan Kiem Lake · Rooftop sky bar · Free breakfast"
+      ],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "Breakfast & airport pickup options",
+      "rating": "4.9",
+      "reviews": "(1,840)"
+    },
+    "b58fc007800b": {
+      "title": "JW Marriott Phu Quoc Emerald Bay",
+      "location": "Phu Quoc · Khem Beach",
+      "classification": "5-star resort",
+      "paragraphs": [
+        "Private white-sand beach · 3 pools · Chanterelle Spa · Water sports"
+      ],
+      "badge": "Only 2 rooms left",
+      "badgeTone": "scarcity",
+      "cancellation": "",
+      "rating": "4.9",
+      "reviews": "(1,950)"
+    }
+  },
+  "sell_hotels_search_results_mobile": {
+    "42927198f1b5": {
+      "title": "Hyatt Regency Danang Resort & Spa",
+      "location": "Da Nang · Non Nuoc",
+      "classification": "5-star resort",
+      "paragraphs": ["Private beach · 5 pools · Free breakfast"],
+      "badge": "Bestseller",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.8",
+      "reviews": "(2,310)"
+    },
+    "4d77e6078dd0": {
+      "title": "Anantara Hoi An Resort",
+      "location": "Hoi An · Riverfront",
+      "classification": "5-star resort",
+      "paragraphs": ["Riverside pool · Free bikes · Breakfast"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.9",
+      "reviews": "(1,420)"
+    },
+    "0d59e097fd46": {
+      "title": "La Siesta Classic Ma May",
+      "location": "Hanoi · Old Quarter",
+      "classification": "5-star hotel",
+      "paragraphs": ["Free breakfast · Rooftop bar · Spa"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.9",
+      "reviews": "(1,840)"
+    },
+    "b58fc007800b": {
+      "title": "JW Marriott Phu Quoc Emerald Bay",
+      "location": "Phu Quoc · Khem Beach",
+      "classification": "5-star resort",
+      "paragraphs": ["Khem Beachfront · Spa · Water sports"],
+      "badge": "Only 2 rooms left",
+      "badgeTone": "scarcity",
+      "cancellation": "",
+      "rating": "4.9",
+      "reviews": "(1,950)"
+    }
+  },
+  "tickets_of_sightseeing_search_results_desktop": {
+    "799f1664447c": {
+      "title": "Sun World Ba Na Hills",
+      "location": "Da Nang · Cable Car & Golden Bridge",
+      "classification": "",
+      "paragraphs": [
+        "Round-trip cable car, Golden Bridge, French Village & Fantasy Park · Buffet lunch option"
+      ],
+      "badge": "Bestseller",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.8",
+      "reviews": "(5,810)"
+    },
+    "dd047377f5f7": {
+      "title": "VinWonders Phu Quoc",
+      "location": "Phu Quoc · Theme Park & Aquarium",
+      "classification": "",
+      "paragraphs": [
+        "Full-day admission · Water park, Sea Shell Aquarium & Once Show"
+      ],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.7",
+      "reviews": "(3,240)"
+    },
+    "0c7d02a5a28a": {
+      "title": "Sun World Fansipan Legend",
+      "location": "Sa Pa · Hoang Lien Son Range",
+      "classification": "",
+      "paragraphs": [
+        "Round-trip cable car to 3,143m summit · Optional Muong Hoa funicular"
+      ],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.9",
+      "reviews": "(2,670)"
+    },
+    "ea847807b087": {
+      "title": "Hue Imperial City",
+      "location": "Hue · UNESCO Heritage",
+      "classification": "",
+      "paragraphs": [
+        "Skip-the-line Imperial Citadel admission · Royal Tomb combo available"
+      ],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "Free cancellation up to 24h prior",
+      "rating": "4.8",
+      "reviews": "(4,110)"
+    }
+  },
+  "tickets_of_sightseeing_search_results_mobile": {
+    "799f1664447c": {
+      "title": "Sun World Ba Na Hills",
+      "location": "Da Nang",
+      "classification": "",
+      "paragraphs": ["Cable car & Golden Bridge entry"],
+      "badge": "Bestseller",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.8",
+      "reviews": "(5,810)"
+    },
+    "dd047377f5f7": {
+      "title": "VinWonders Phu Quoc",
+      "location": "Phu Quoc",
+      "classification": "",
+      "paragraphs": ["Full-day theme park & aquarium pass"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.7",
+      "reviews": "(3,240)"
+    },
+    "0c7d02a5a28a": {
+      "title": "Sun World Fansipan Legend",
+      "location": "Sa Pa",
+      "classification": "",
+      "paragraphs": ["Round-trip cable car & peak pass"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.9",
+      "reviews": "(2,670)"
+    },
+    "ea847807b087": {
+      "title": "Hue Imperial City",
+      "location": "Hue",
+      "classification": "",
+      "paragraphs": ["Skip-the-line heritage complex ticket"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.8",
+      "reviews": "(4,110)"
+    }
+  },
+  "transportations_search_results_desktop": {
+    "696a60bf77c4": {
+      "title": "Noi Bai Airport → Hanoi Old Quarter",
+      "location": "Airport Transfer · Private Sedan",
+      "classification": "",
+      "paragraphs": [
+        "~45 mins · Private service · Up to 3 passengers & 3 suitcases · Flight tracking"
+      ],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "Free cancellation 24h before pickup",
+      "rating": "4.9",
+      "reviews": "(1,180)"
+    },
+    "0745122d64f2": {
+      "title": "Da Nang Airport → Hoi An",
+      "location": "Private Car · 7-Seat MPV",
+      "classification": "",
+      "paragraphs": [
+        "~50 mins · Private service · Door-to-door hotel drop-off · A/C & Wi-Fi"
+      ],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.9",
+      "reviews": "(940)"
+    },
+    "26df74e89692": {
+      "title": "Hanoi → Sa Pa by sleeper bus",
+      "location": "Intercity Bus · VIP Cabin",
+      "classification": "",
+      "paragraphs": [
+        "~5.5 hours · Shared service · Seat selection included · USB charging & blanket"
+      ],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.7",
+      "reviews": "(685)"
+    },
+    "5f8f558fc662": {
+      "title": "Hue → Da Nang by train",
+      "location": "Scenic Rail · Soft Seat",
+      "classification": "",
+      "paragraphs": [
+        "~2.5 hours · Shared service · Coastal Hai Van Pass views · Seat selection"
+      ],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.8",
+      "reviews": "(530)"
+    }
+  },
+  "transportations_search_results_mobile": {
+    "696a60bf77c4": {
+      "title": "Noi Bai Airport → Hanoi Old Quarter",
+      "location": "Airport Transfer · Sedan",
+      "classification": "",
+      "paragraphs": ["~45 mins · Private service"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": null,
+      "reviews": null
+    },
+    "0745122d64f2": {
+      "title": "Da Nang Airport → Hoi An",
+      "location": "Private Car · MPV",
+      "classification": "",
+      "paragraphs": ["~50 mins · Private service"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": null,
+      "reviews": null
+    },
+    "26df74e89692": {
+      "title": "Hanoi → Sa Pa by sleeper bus",
+      "location": "Intercity Bus · VIP Cabin",
+      "classification": "",
+      "paragraphs": ["~5.5 hours · Shared service"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": null,
+      "reviews": null
+    },
+    "5f8f558fc662": {
+      "title": "Hue → Da Nang by train",
+      "location": "Scenic Rail · Soft Seat",
+      "classification": "",
+      "paragraphs": ["~2.5 hours · Shared service"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": null,
+      "reviews": null
+    }
+  },
+  "vietjourney_homepage_desktop": {
+    "0d59e097fd46": {
+      "title": "La Siesta Classic Ma May",
+      "location": "Hanoi",
+      "classification": "5-star hotel",
+      "paragraphs": ["Free breakfast · Rooftop bar · Spa"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.9",
+      "reviews": "(1,840 reviews)"
+    },
+    "42927198f1b5": {
+      "title": "Hyatt Regency Danang Resort",
+      "location": "Da Nang",
+      "classification": "5-star resort",
+      "paragraphs": ["Private beach · Infinity pool · Kids club"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.8",
+      "reviews": "(2,310 reviews)"
+    },
+    "4d77e6078dd0": {
+      "title": "Anantara Hoi An Resort",
+      "location": "Hoi An",
+      "classification": "5-star resort",
+      "paragraphs": ["Riverfront garden · Pool · Free bikes"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.9",
+      "reviews": "(1,420 reviews)"
+    },
+    "b58fc007800b": {
+      "title": "JW Marriott Phu Quoc Emerald Bay",
+      "location": "Phu Quoc",
+      "classification": "5-star resort",
+      "paragraphs": ["Khem Beachfront · Spa · Water sports"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.9",
+      "reviews": "(1,950 reviews)"
+    },
+    "e09116ea1127": {
+      "title": "Ambassador Signature Cruise",
+      "location": "Ha Long Bay · Sung Sot Cave",
+      "classification": "",
+      "paragraphs": [
+        "2 days · 1 night",
+        "Balcony suite · All meals & kayaking"
+      ],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.9",
+      "reviews": "(1,620)"
+    },
+    "e989474e0bd8": {
+      "title": "Orchid Trendy Luxury Cruise",
+      "location": "Lan Ha Bay · Cat Ba Island",
+      "classification": "",
+      "paragraphs": [
+        "2 days · 1 night",
+        "Ocean view cabin · Jacuzzi & bamboo boat"
+      ],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.8",
+      "reviews": "(980)"
+    },
+    "ddc622c96f5c": {
+      "title": "Dragon Legend Heritage Junk",
+      "location": "Bai Tu Long Bay · Vung Vieng",
+      "classification": "",
+      "paragraphs": [
+        "3 days · 2 nights",
+        "Teak cabin · Tai Chi & fishing village"
+      ],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.9",
+      "reviews": "(740)"
+    },
+    "29e084b3d9bb": {
+      "title": "Mekong Eyes Classic Sampan",
+      "location": "Mekong Delta · Can Tho",
+      "classification": "",
+      "paragraphs": [
+        "2 days · 1 night",
+        "Riverside cabin · Floating market tour"
+      ],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.7",
+      "reviews": "(615)"
+    },
+    "696a60bf77c4": {
+      "title": "Noi Bai Airport → Hanoi Old Quarter",
+      "location": "Airport Transfer · Sedan",
+      "classification": "",
+      "paragraphs": ["~45 mins · Private service"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": null,
+      "reviews": null
+    },
+    "0745122d64f2": {
+      "title": "Da Nang Airport → Hoi An",
+      "location": "Private Car · MPV",
+      "classification": "",
+      "paragraphs": ["~50 mins · Private service"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": null,
+      "reviews": null
+    },
+    "26df74e89692": {
+      "title": "Hanoi → Sa Pa by sleeper bus",
+      "location": "Intercity Bus · VIP Cabin",
+      "classification": "",
+      "paragraphs": ["~5.5 hours · Shared service"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": null,
+      "reviews": null
+    },
+    "5f8f558fc662": {
+      "title": "Hue → Da Nang by train",
+      "location": "Scenic Rail · Soft Seat",
+      "classification": "",
+      "paragraphs": ["~2.5 hours · Shared service"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": null,
+      "reviews": null
+    },
+    "799f1664447c": {
+      "title": "Sun World Ba Na Hills",
+      "location": "Da Nang",
+      "classification": "",
+      "paragraphs": ["Cable car & Golden Bridge entry"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.8",
+      "reviews": "(5,810)"
+    },
+    "dd047377f5f7": {
+      "title": "VinWonders Phu Quoc",
+      "location": "Phu Quoc",
+      "classification": "",
+      "paragraphs": ["Full-day theme park & aquarium pass"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.7",
+      "reviews": "(3,240)"
+    },
+    "0c7d02a5a28a": {
+      "title": "Sun World Fansipan Legend",
+      "location": "Sa Pa",
+      "classification": "",
+      "paragraphs": ["Round-trip cable car & peak pass"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.9",
+      "reviews": "(2,670)"
+    },
+    "ea847807b087": {
+      "title": "Hue Imperial City",
+      "location": "Hue",
+      "classification": "",
+      "paragraphs": ["Skip-the-line heritage complex ticket"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.8",
+      "reviews": "(4,110)"
+    }
+  },
+  "vietjourney_homepage_mobile": {
+    "0d59e097fd46": {
+      "title": "La Siesta Classic Ma May",
+      "location": "Hanoi",
+      "classification": "5-star hotel",
+      "paragraphs": ["Free breakfast · Rooftop bar · Spa"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.9",
+      "reviews": "(1,840)"
+    },
+    "42927198f1b5": {
+      "title": "Hyatt Regency Danang Resort",
+      "location": "Da Nang",
+      "classification": "5-star resort",
+      "paragraphs": ["Private beach · Infinity pool · Kids club"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.8",
+      "reviews": "(2,310)"
+    },
+    "4d77e6078dd0": {
+      "title": "Anantara Hoi An Resort",
+      "location": "Hoi An",
+      "classification": "5-star resort",
+      "paragraphs": ["Riverfront garden · Pool · Free bikes"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.9",
+      "reviews": "(1,420)"
+    },
+    "b58fc007800b": {
+      "title": "JW Marriott Phu Quoc Emerald Bay",
+      "location": "Phu Quoc",
+      "classification": "5-star resort",
+      "paragraphs": ["Khem Beachfront · Spa · Water sports"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.9",
+      "reviews": "(1,950)"
+    },
+    "e09116ea1127": {
+      "title": "Ambassador Signature Cruise",
+      "location": "Ha Long Bay · Sung Sot Cave",
+      "classification": "",
+      "paragraphs": ["2 days · 1 night · Balcony suite"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.9",
+      "reviews": "(1,620)"
+    },
+    "e989474e0bd8": {
+      "title": "Orchid Trendy Luxury Cruise",
+      "location": "Lan Ha Bay · Cat Ba Island",
+      "classification": "",
+      "paragraphs": ["2 days · 1 night · Ocean view cabin"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.8",
+      "reviews": "(980)"
+    },
+    "ddc622c96f5c": {
+      "title": "Dragon Legend Heritage Junk",
+      "location": "Bai Tu Long Bay · Vung Vieng",
+      "classification": "",
+      "paragraphs": ["3 days · 2 nights · Teak cabin"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.9",
+      "reviews": "(740)"
+    },
+    "29e084b3d9bb": {
+      "title": "Mekong Eyes Classic Sampan",
+      "location": "Mekong Delta · Can Tho",
+      "classification": "",
+      "paragraphs": ["2 days · 1 night · Riverside cabin"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.7",
+      "reviews": "(615)"
+    },
+    "696a60bf77c4": {
+      "title": "Noi Bai Airport → Hanoi Old Quarter",
+      "location": "Airport Transfer · Sedan",
+      "classification": "",
+      "paragraphs": ["~45 mins · Private service"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": null,
+      "reviews": null
+    },
+    "0745122d64f2": {
+      "title": "Da Nang Airport → Hoi An",
+      "location": "Private Car · MPV",
+      "classification": "",
+      "paragraphs": ["~50 mins · Private service"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": null,
+      "reviews": null
+    },
+    "26df74e89692": {
+      "title": "Hanoi → Sa Pa by sleeper bus",
+      "location": "Intercity Bus · VIP Cabin",
+      "classification": "",
+      "paragraphs": ["~5.5 hours · Shared service"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": null,
+      "reviews": null
+    },
+    "5f8f558fc662": {
+      "title": "Hue → Da Nang by train",
+      "location": "Scenic Rail · Soft Seat",
+      "classification": "",
+      "paragraphs": ["~2.5 hours · Shared service"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": null,
+      "reviews": null
+    },
+    "799f1664447c": {
+      "title": "Sun World Ba Na Hills",
+      "location": "Da Nang",
+      "classification": "",
+      "paragraphs": ["Cable car & Golden Bridge entry"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.8",
+      "reviews": "(5,810)"
+    },
+    "dd047377f5f7": {
+      "title": "VinWonders Phu Quoc",
+      "location": "Phu Quoc",
+      "classification": "",
+      "paragraphs": ["Full-day theme park & aquarium pass"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.7",
+      "reviews": "(3,240)"
+    },
+    "0c7d02a5a28a": {
+      "title": "Sun World Fansipan Legend",
+      "location": "Sa Pa",
+      "classification": "",
+      "paragraphs": ["Round-trip cable car & peak pass"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.9",
+      "reviews": "(2,670)"
+    },
+    "ea847807b087": {
+      "title": "Hue Imperial City",
+      "location": "Hue",
+      "classification": "",
+      "paragraphs": ["Skip-the-line heritage complex ticket"],
+      "badge": "",
+      "badgeTone": "navy",
+      "cancellation": "",
+      "rating": "4.8",
+      "reviews": "(4,110)"
+    }
+  }
+}

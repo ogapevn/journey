@@ -1,0 +1,373 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>transportations — VietJourney Search Results</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1A2B49',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EDF0FF',
+        'on-primary-container': '#1A2B49',
+        'brand-orange': '#FF5533',
+        'brand-orange-hover': '#E64525',
+        'on-brand-orange': '#192A48',
+        'secondary': '#0071EB',
+        'on-secondary': '#FFFFFF',
+        'star-amber': '#FFB800',
+        'badge-scarcity': '#C62828',
+        'on-badge-scarcity': '#FFFFFF',
+        'discount-red': '#C62828',
+        'success': '#1B7A43',
+        'on-success': '#FFFFFF',
+        'surface': '#FFFFFF',
+        'on-surface': '#1A2B49',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F5F7FA',
+        'surface-container': '#EBEEF2',
+        'surface-container-high': '#E1E5EC',
+        'on-surface-variant': '#5A6577',
+        'outline': '#75777E',
+        'outline-variant': '#DCE0E6',
+        'footer-bg': '#1A2B49',
+        'on-footer': '#FFFFFF',
+        'on-footer-muted': '#B6C7EC',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'card-hover': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col bg-surface" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+      <div class="px-page-margin py-3 flex items-center justify-between gap-gutter-sm">
+        <a href="../vietjourney-home-mobile/HomeMobile.html" class="flex items-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+          <svg width="28" height="28" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <rect width="36" height="36" rx="10" fill="#FF5533"></rect>
+            <path d="M18 7C13.029 7 9 11.029 9 16C9 22.5 18 29.5 18 29.5C18 29.5 27 22.5 27 16C27 11.029 22.971 7 18 7Z" fill="#FFFFFF"></path>
+            <circle cx="18" cy="15.5" r="3.5" fill="#1A2B49"></circle>
+          </svg>
+          <span class="font-display text-title-lg text-on-surface tracking-tight" data-design-text-token="title-lg">VietJourney</span>
+        </a>
+        <nav aria-label="Mobile actions" class="flex items-center gap-gutter-md">
+          <a href="#wishlist" aria-label="Wishlist" class="relative inline-flex items-center justify-center text-on-surface">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">favorite_border</span>
+            <span id="mobile-wishlist-count" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="ml-1 inline-flex items-center justify-center min-w-5 h-5 px-1 rounded-full bg-surface-container text-on-surface">
+              <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">0</span>
+            </span>
+          </a>
+          <a href="#cart" aria-label="Cart" class="relative inline-flex items-center justify-center text-on-surface">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">shopping_cart</span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="ml-1 inline-flex items-center justify-center min-w-5 h-5 px-1 rounded-full bg-brand-orange text-on-brand-orange">
+              <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">2</span>
+            </span>
+          </a>
+          <a href="#profile" aria-label="Profile" class="w-8 h-8 rounded-full bg-primary text-on-primary inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">person</span>
+          </a>
+        </nav>
+      </div>
+      <div class="border-t border-outline-variant px-page-margin flex items-center gap-2 overflow-x-auto">
+        <a href="../listing-sell-hotels-mobile/ListingSellHotelsMobile.html" class="shrink-0 inline-flex items-center gap-1.5 px-2.5 py-2.5 border-b-2 border-transparent text-on-surface-variant whitespace-nowrap">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">hotel</span>
+          <span class="font-headline text-label-md" data-design-text-token="label-md">sell hotels</span>
+        </a>
+        <a href="../listing-cruise-mobile/ListingCruiseMobile.html" class="shrink-0 inline-flex items-center gap-1.5 px-2.5 py-2.5 border-b-2 border-transparent text-on-surface-variant whitespace-nowrap">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">directions_boat</span>
+          <span class="font-headline text-label-md" data-design-text-token="label-md">cruise</span>
+        </a>
+        <a href="../listing-transportations-mobile/ListingTransportationsMobile.html" aria-current="page" class="shrink-0 inline-flex items-center gap-1.5 px-2.5 py-2.5 border-b-2 border-brand-orange text-primary whitespace-nowrap">
+          <span class="material-symbols-outlined text-[18px] text-brand-orange" aria-hidden="true">directions_car</span>
+          <span class="font-headline text-label-md" data-design-text-token="label-md">transportations</span>
+        </a>
+        <a href="../listing-tickets-sightseeing-mobile/ListingTicketsSightseeingMobile.html" class="shrink-0 inline-flex items-center gap-1.5 px-2.5 py-2.5 border-b-2 border-transparent text-on-surface-variant whitespace-nowrap">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">confirmation_number</span>
+          <span class="font-headline text-label-md" data-design-text-token="label-md">tickets of sightseeing</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1 bg-surface-container-low/40">
+      <section class="bg-surface border-b border-outline-variant px-page-margin py-3">
+        <form onsubmit="event.preventDefault()" class="flex flex-col gap-2">
+          <div class="grid grid-cols-2 gap-2">
+            <div class="flex items-center gap-1.5 px-2.5 py-2 rounded-DEFAULT bg-surface-container-low border border-outline-variant">
+              <span class="material-symbols-outlined text-on-surface-variant text-[16px]" aria-hidden="true">flight_land</span>
+              <input type="text" aria-label="Origin" value="Da Nang Airport" class="w-full border-0 bg-transparent p-0 font-body text-body-sm text-on-surface focus:ring-0">
+            </div>
+            <div class="flex items-center gap-1.5 px-2.5 py-2 rounded-DEFAULT bg-surface-container-low border border-outline-variant">
+              <span class="material-symbols-outlined text-on-surface-variant text-[16px]" aria-hidden="true">location_on</span>
+              <input type="text" aria-label="Destination" value="Hoi An" class="w-full border-0 bg-transparent p-0 font-body text-body-sm text-on-surface focus:ring-0">
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-2">
+            <div class="flex items-center gap-1.5 px-2.5 py-2 rounded-DEFAULT bg-surface-container-low border border-outline-variant">
+              <span class="material-symbols-outlined text-on-surface-variant text-[16px]" aria-hidden="true">calendar_today</span>
+              <input type="text" aria-label="Travel date" value="May 14, 2026" class="w-full border-0 bg-transparent p-0 font-body text-body-sm text-on-surface focus:ring-0">
+            </div>
+            <div class="flex items-center gap-1.5 px-2.5 py-2 rounded-DEFAULT bg-surface-container-low border border-outline-variant">
+              <span class="material-symbols-outlined text-on-surface-variant text-[16px]" aria-hidden="true">group</span>
+              <input type="text" aria-label="Passengers" value="2 passengers" class="w-full border-0 bg-transparent p-0 font-body text-body-sm text-on-surface focus:ring-0">
+            </div>
+          </div>
+        </form>
+      </section>
+
+      <section class="px-page-margin py-gutter-md flex flex-col gap-gutter-md">
+        <div>
+          <nav aria-label="Breadcrumb" class="flex items-center gap-1 font-body text-body-sm text-on-surface-variant mb-1">
+            <a href="../vietjourney-home-mobile/HomeMobile.html" data-design-text-token="body-sm">Home</a>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">chevron_right</span>
+            <span data-design-text-token="body-sm">Vietnam</span>
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">chevron_right</span>
+            <span class="text-on-surface font-semibold" data-design-text-token="body-sm">transportations</span>
+          </nav>
+          <h1 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">transportations</h1>
+          <p class="font-body text-body-sm text-on-surface-variant mt-0.5" data-design-text-token="body-sm">
+            <span class="tabular-nums font-semibold text-on-surface">4</span> transfers, buses, and trains
+          </p>
+        </div>
+
+        <div class="flex items-center justify-between gap-2">
+          <button type="button" onclick="toggleMobileFilterDrawer(true)" class="inline-flex items-center gap-1.5 rounded-full border border-outline-variant bg-surface px-3.5 py-2 font-label text-label-md text-on-surface">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">tune</span>
+            <span data-design-text-token="label-md">Filters</span>
+          </button>
+          <select aria-label="Sort results" class="rounded-full border border-outline-variant bg-surface px-3 py-2 font-body text-body-sm text-on-surface">
+            <option value="recommended" selected>Recommended</option>
+            <option value="price-asc">Lowest price</option>
+            <option value="duration">Fastest</option>
+          </select>
+        </div>
+
+        <div class="grid grid-cols-1 gap-gutter-md">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col bg-surface rounded-md border border-outline-variant overflow-hidden shadow-sm">
+            <div class="relative aspect-[4/3] w-full bg-surface-container">
+              <img src="images/image_1.png" alt="Private sedan airport transfer" class="w-full h-full object-cover">
+              <button type="button" onclick="toggleMobileWishlist(this)" aria-label="Save Noi Bai Airport transfer" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface/90 text-on-surface inline-flex items-center justify-center shadow-sm">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite_border</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-1">
+              <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-wide" data-design-text-token="label-sm">Airport Transfer · Sedan</span>
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Noi Bai Airport → Hanoi Old Quarter</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">~45 mins · Private service</p>
+              <div class="pt-gutter-sm flex items-center justify-between gap-2">
+                <div>
+                  <span class="font-headline text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">380,000 ₫</span>
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm"> / vehicle</span>
+                </div>
+                <a href="#transport-details" class="inline-flex items-center justify-center rounded-full bg-brand-orange text-on-brand-orange px-gutter-md py-2">
+                  <span class="font-headline text-label-sm" data-design-text-token="label-sm">View options</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col bg-surface rounded-md border border-outline-variant overflow-hidden shadow-sm">
+            <div class="relative aspect-[4/3] w-full bg-surface-container">
+              <img src="images/image_2.png" alt="Private MPV transfer between Da Nang Airport and Hoi An" class="w-full h-full object-cover">
+              <button type="button" onclick="toggleMobileWishlist(this)" aria-label="Save Da Nang Airport transfer" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface/90 text-on-surface inline-flex items-center justify-center shadow-sm">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite_border</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-1">
+              <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-wide" data-design-text-token="label-sm">Private Car · MPV</span>
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Da Nang Airport → Hoi An</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">~50 mins · Private service</p>
+              <div class="pt-gutter-sm flex items-center justify-between gap-2">
+                <div>
+                  <span class="font-headline text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">420,000 ₫</span>
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm"> / vehicle</span>
+                </div>
+                <a href="#transport-details" class="inline-flex items-center justify-center rounded-full bg-brand-orange text-on-brand-orange px-gutter-md py-2">
+                  <span class="font-headline text-label-sm" data-design-text-token="label-sm">View options</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col bg-surface rounded-md border border-outline-variant overflow-hidden shadow-sm">
+            <div class="relative aspect-[4/3] w-full bg-surface-container">
+              <img src="images/image_3.png" alt="VIP sleeper bus to Sa Pa" class="w-full h-full object-cover">
+              <button type="button" onclick="toggleMobileWishlist(this)" aria-label="Save Hanoi to Sa Pa bus" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface/90 text-on-surface inline-flex items-center justify-center shadow-sm">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite_border</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-1">
+              <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-wide" data-design-text-token="label-sm">Intercity Bus · VIP Cabin</span>
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Hanoi → Sa Pa by sleeper bus</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">~5.5 hours · Shared service</p>
+              <div class="pt-gutter-sm flex items-center justify-between gap-2">
+                <div>
+                  <span class="font-headline text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">450,000 ₫</span>
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm"> / person</span>
+                </div>
+                <a href="#transport-details" class="inline-flex items-center justify-center rounded-full bg-brand-orange text-on-brand-orange px-gutter-md py-2">
+                  <span class="font-headline text-label-sm" data-design-text-token="label-sm">View options</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col bg-surface rounded-md border border-outline-variant overflow-hidden shadow-sm">
+            <div class="relative aspect-[4/3] w-full bg-surface-container">
+              <img src="images/image_4.png" alt="Scenic train from Hue to Da Nang" class="w-full h-full object-cover">
+              <button type="button" onclick="toggleMobileWishlist(this)" aria-label="Save Hue to Da Nang train" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-surface/90 text-on-surface inline-flex items-center justify-center shadow-sm">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite_border</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-1">
+              <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-wide" data-design-text-token="label-sm">Scenic Rail · Soft Seat</span>
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Hue → Da Nang by train</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">~2.5 hours · Shared service</p>
+              <div class="pt-gutter-sm flex items-center justify-between gap-2">
+                <div>
+                  <span class="font-headline text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">240,000 ₫</span>
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm"> / person</span>
+                </div>
+                <a href="#transport-details" class="inline-flex items-center justify-center rounded-full bg-brand-orange text-on-brand-orange px-gutter-md py-2">
+                  <span class="font-headline text-label-sm" data-design-text-token="label-sm">View options</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <button type="button" class="w-full rounded-full border border-primary text-primary py-2.5 font-headline text-label-md">
+          <span data-design-text-token="label-md">Load more routes</span>
+        </button>
+      </section>
+    </main>
+
+    <!-- Mobile Filter Drawer -->
+    <div id="mobile-filter-drawer" role="dialog" aria-modal="true" aria-label="Transportation filters" class="fixed inset-0 z-50 hidden bg-primary/50 flex-col justify-end">
+      <div class="bg-surface rounded-t-xl p-gutter-md max-h-[724px] overflow-y-auto flex flex-col gap-gutter-md" data-stitch-vh="max-h-[724px]===max-h-[82vh]">
+        <div class="flex items-center justify-between pb-2 border-b border-outline-variant">
+          <h2 class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Filters</h2>
+          <button type="button" onclick="toggleMobileFilterDrawer(false)" aria-label="Close filters" class="p-1 text-on-surface"><span class="material-symbols-outlined text-[24px]">close</span></button>
+        </div>
+        <div class="flex flex-col gap-2">
+          <h3 class="font-headline text-label-lg text-on-surface" data-design-text-token="label-lg">Vehicle type</h3>
+          <label class="flex items-center gap-2 font-body text-body-md"><input type="checkbox" checked class="rounded border-outline text-primary"><span data-design-text-token="body-md">Private Sedan / MPV</span></label>
+          <label class="flex items-center gap-2 font-body text-body-md"><input type="checkbox" checked class="rounded border-outline text-primary"><span data-design-text-token="body-md">VIP Sleeper Bus</span></label>
+          <label class="flex items-center gap-2 font-body text-body-md"><input type="checkbox" checked class="rounded border-outline text-primary"><span data-design-text-token="body-md">Scenic Train</span></label>
+        </div>
+        <button type="button" onclick="toggleMobileFilterDrawer(false)" class="w-full rounded-full bg-brand-orange text-on-brand-orange py-3 font-headline text-label-lg">
+          <span data-design-text-token="label-lg">Apply filters</span>
+        </button>
+      </div>
+    </div>
+
+    <footer class="bg-footer-bg text-on-footer">
+      <div class="px-page-margin py-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-sm">
+          <label for="mobile-footer-lang" class="font-label text-label-sm text-on-footer-muted" data-design-text-token="label-sm">Language</label>
+          <select id="mobile-footer-lang" class="bg-primary text-on-footer border border-on-footer/30 rounded-DEFAULT px-3 py-2 font-body text-body-md"><option value="en" selected>English</option></select>
+          <label for="mobile-footer-currency" class="font-label text-label-sm text-on-footer-muted mt-2" data-design-text-token="label-sm">Currency</label>
+          <select id="mobile-footer-currency" class="bg-primary text-on-footer border border-on-footer/30 rounded-DEFAULT px-3 py-2 font-body text-body-md"><option value="VND" selected>Vietnamese Dong (₫)</option></select>
+        </div>
+        <div class="grid grid-cols-2 gap-gutter-md pt-gutter-md border-t border-on-footer/15">
+          <a href="#about-us" class="font-body text-body-md text-on-footer-muted" data-design-text-token="body-md">About Us</a>
+          <a href="#help-center" class="font-body text-body-md text-on-footer-muted" data-design-text-token="body-md">Help Center</a>
+          <a href="#contact" class="font-body text-body-md text-on-footer-muted" data-design-text-token="body-md">Contact</a>
+          <a href="#terms" class="font-body text-body-md text-on-footer-muted" data-design-text-token="body-md">Terms &amp; Conditions</a>
+          <a href="#privacy" class="font-body text-body-md text-on-footer-muted" data-design-text-token="body-md">Privacy Policy</a>
+          <a href="#become-supplier" class="font-body text-body-md text-on-footer-muted" data-design-text-token="body-md">Become a Supplier</a>
+        </div>
+        <p class="font-body text-body-sm text-on-footer-muted pt-gutter-sm border-t border-on-footer/15" data-design-text-token="body-sm">© 2026 VietJourney. Crafted for travelers exploring Vietnam.</p>
+      </div>
+    </footer>
+  </div>
+  <script>
+    function toggleMobileWishlist(btn) {
+      const icon = btn.querySelector('.material-symbols-outlined');
+      const countEl = document.querySelector('#mobile-wishlist-count span');
+      let count = parseInt(countEl.textContent || '0', 10);
+      if (icon.textContent.trim() === 'favorite_border') {
+        icon.textContent = 'favorite'; icon.style.fontVariationSettings = "'FILL' 1"; icon.classList.add('text-discount-red'); count += 1;
+      } else {
+        icon.textContent = 'favorite_border'; icon.style.fontVariationSettings = "'FILL' 0"; icon.classList.remove('text-discount-red'); count = Math.max(0, count - 1);
+      }
+      countEl.textContent = String(count);
+    }
+    function toggleMobileFilterDrawer(open) {
+      const drawer = document.getElementById('mobile-filter-drawer');
+      drawer.classList.toggle('hidden', !open);
+      drawer.classList.toggle('flex', open);
+    }
+  </script>
+
+
+</body></html>

@@ -1,0 +1,964 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VietJourney — Book Things To Do, Attractions, and Tours in Vietnam</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#1A2B49',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#EDF0FF',
+        'on-primary-container': '#1A2B49',
+        'brand-orange': '#FF5533',
+        'brand-orange-hover': '#E64525',
+        'on-brand-orange': '#192A48',
+        'secondary': '#0071EB',
+        'on-secondary': '#FFFFFF',
+        'star-amber': '#FFB800',
+        'badge-scarcity': '#C62828',
+        'on-badge-scarcity': '#FFFFFF',
+        'discount-red': '#C62828',
+        'success': '#1B7A43',
+        'on-success': '#FFFFFF',
+        'surface': '#FFFFFF',
+        'on-surface': '#1A2B49',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F5F7FA',
+        'surface-container': '#EBEEF2',
+        'surface-container-high': '#E1E5EC',
+        'on-surface-variant': '#5A6577',
+        'outline': '#75777E',
+        'outline-variant': '#DCE0E6',
+        'footer-bg': '#1A2B49',
+        'on-footer': '#FFFFFF',
+        'on-footer-muted': '#B6C7EC',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['16px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '700' }],
+        'label-md': ['14px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'card-hover': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col bg-surface" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Mobile Header -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+      <div class="px-page-margin py-3 flex items-center justify-between gap-gutter-sm">
+        <a href="#top" class="flex items-center gap-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm">
+          <svg width="28" height="28" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <rect width="36" height="36" rx="10" fill="#FF5533"></rect>
+            <path d="M18 7C13.029 7 9 11.029 9 16C9 22.5 18 29.5 18 29.5C18 29.5 27 22.5 27 16C27 11.029 22.971 7 18 7Z" fill="#FFFFFF"></path>
+            <circle cx="18" cy="15.5" r="3.5" fill="#1A2B49"></circle>
+          </svg>
+          <span class="font-display text-title-lg text-on-surface tracking-tight" data-design-text-token="title-lg">VietJourney</span>
+        </a>
+
+        <nav aria-label="Mobile actions" class="flex items-center gap-gutter-md">
+          <a href="#wishlist" aria-label="Wishlist" class="relative inline-flex items-center justify-center text-on-surface">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">favorite_border</span>
+            <span id="mobile-wishlist-count" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="ml-1 inline-flex items-center justify-center min-w-5 h-5 px-1 rounded-full bg-surface-container text-on-surface">
+              <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">0</span>
+            </span>
+          </a>
+
+          <a href="#cart" aria-label="Cart" class="relative inline-flex items-center justify-center text-on-surface">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">shopping_cart</span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="ml-1 inline-flex items-center justify-center min-w-5 h-5 px-1 rounded-full bg-brand-orange text-on-brand-orange">
+              <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">2</span>
+            </span>
+          </a>
+
+          <a href="#profile" aria-label="Profile" class="w-8 h-8 rounded-full bg-primary text-on-primary inline-flex items-center justify-center">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">person</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Mobile Hero Section -->
+      <section class="relative w-full min-h-[460px] overflow-hidden bg-primary flex items-center">
+        <img src="images/image_1.png" alt="Emerald waters and limestone karsts of Ha Long Bay, Vietnam at golden hour" class="absolute inset-0 w-full h-full object-cover object-center">
+        <div class="absolute inset-0 bg-gradient-to-b from-primary/75 via-primary/65 to-primary/85"></div>
+
+        <div class="relative z-10 w-full px-page-margin py-gutter-xl flex flex-col gap-gutter-md">
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-on-primary text-balance">Experiences worth traveling for</h1>
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-on-primary text-pretty">Discover unforgettable things to do across Vietnam.</p>
+
+          <!-- Stacked Mobile Search Controls -->
+          <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" onsubmit="event.preventDefault()" class="mt-gutter-sm w-full bg-surface rounded-lg p-3 shadow-lg border border-outline-variant flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm px-3 py-2.5 rounded-DEFAULT bg-surface-container-low border border-outline-variant">
+              <span class="material-symbols-outlined text-on-surface-variant text-[20px]" aria-hidden="true">search</span>
+              <input id="mobile-search-input" type="search" aria-label="Find places and things to do" placeholder="Find places and things to do" class="w-full border-0 bg-transparent p-0 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:ring-0">
+            </div>
+
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <button type="button" class="flex items-center gap-1.5 px-3 py-2.5 rounded-DEFAULT bg-surface-container-low border border-outline-variant text-on-surface">
+                <span class="material-symbols-outlined text-on-surface-variant text-[18px]" aria-hidden="true">calendar_today</span>
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">Choose dates</span>
+              </button>
+              <button type="button" class="flex items-center gap-1.5 px-3 py-2.5 rounded-DEFAULT bg-surface-container-low border border-outline-variant text-on-surface">
+                <span class="material-symbols-outlined text-on-surface-variant text-[18px]" aria-hidden="true">group</span>
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">Travelers</span>
+              </button>
+            </div>
+
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center rounded-full bg-brand-orange hover:bg-brand-orange-hover text-on-brand-orange py-3 transition-colors duration-state-change">
+              <span class="font-headline text-label-lg" data-design-text-token="label-lg">Search</span>
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <!-- Category Navigation & Dynamic Mobile Booking Search -->
+      <section aria-label="Booking categories" class="px-page-margin pt-gutter-lg pb-gutter-md">
+        <!-- Horizontally Scrollable Category Tabs -->
+        <div role="tablist" aria-label="Travel booking categories" class="flex items-center gap-1 border-b border-outline-variant overflow-x-auto flex-nowrap">
+          <button type="button" role="tab" id="mobile-tab-hotels" aria-selected="true" aria-controls="mobile-panel-hotels" data-category="hotels" onclick="switchMobileCategory(&#39;hotels&#39;)" class="mobile-category-tab shrink-0 inline-flex items-center gap-1.5 px-3 py-3 border-b-2 border-brand-orange text-primary whitespace-nowrap">
+            <span class="material-symbols-outlined text-[18px] text-brand-orange" aria-hidden="true">hotel</span>
+            <span class="font-headline text-label-md" data-design-text-token="label-md">sell hotels</span>
+          </button>
+
+          <button type="button" role="tab" id="mobile-tab-cruises" aria-selected="false" aria-controls="mobile-panel-cruises" data-category="cruises" onclick="switchMobileCategory(&#39;cruises&#39;)" class="mobile-category-tab shrink-0 inline-flex items-center gap-1.5 px-3 py-3 border-b-2 border-transparent text-on-surface-variant whitespace-nowrap">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">directions_boat</span>
+            <span class="font-headline text-label-md" data-design-text-token="label-md">cruise</span>
+          </button>
+
+          <button type="button" role="tab" id="mobile-tab-transportation" aria-selected="false" aria-controls="mobile-panel-transportation" data-category="transportation" onclick="switchMobileCategory(&#39;transportation&#39;)" class="mobile-category-tab shrink-0 inline-flex items-center gap-1.5 px-3 py-3 border-b-2 border-transparent text-on-surface-variant whitespace-nowrap">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">directions_car</span>
+            <span class="font-headline text-label-md" data-design-text-token="label-md">transportations</span>
+          </button>
+
+          <button type="button" role="tab" id="mobile-tab-attractions" aria-selected="false" aria-controls="mobile-panel-attractions" data-category="attractions" onclick="switchMobileCategory(&#39;attractions&#39;)" class="mobile-category-tab shrink-0 inline-flex items-center gap-1.5 px-3 py-3 border-b-2 border-transparent text-on-surface-variant whitespace-nowrap">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">confirmation_number</span>
+            <span class="font-headline text-label-md" data-design-text-token="label-md">tickets of sightseeing</span>
+          </button>
+        </div>
+
+        <!-- Stacked Mobile Category-Specific Search Panel -->
+        <div class="mt-gutter-md bg-surface rounded-lg border border-outline-variant shadow-sm p-3">
+          <!-- Hotels Panel -->
+          <form id="mobile-panel-hotels" role="tabpanel" aria-labelledby="mobile-tab-hotels" onsubmit="event.preventDefault()" class="mobile-category-panel flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-2 px-3 py-2.5 rounded-DEFAULT bg-surface-container-low border border-outline-variant">
+              <span class="material-symbols-outlined text-on-surface-variant text-[18px]" aria-hidden="true">location_on</span>
+              <div class="flex flex-col flex-1 min-w-0">
+                <label for="m-hotel-dest" class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Destination</label>
+                <input id="m-hotel-dest" type="text" value="Hanoi, Da Nang, Hoi An, Phu Quoc" class="w-full border-0 bg-transparent p-0 font-body text-body-md text-on-surface focus:ring-0 truncate">
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <div class="flex items-center gap-2 px-3 py-2 rounded-DEFAULT bg-surface-container-low border border-outline-variant">
+                <span class="material-symbols-outlined text-on-surface-variant text-[18px]" aria-hidden="true">calendar_today</span>
+                <div class="flex flex-col min-w-0">
+                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Check-in</span>
+                  <span class="font-body text-body-sm text-on-surface truncate" data-design-text-token="body-sm">May 14, 2026</span>
+                </div>
+              </div>
+              <div class="flex items-center gap-2 px-3 py-2 rounded-DEFAULT bg-surface-container-low border border-outline-variant">
+                <span class="material-symbols-outlined text-on-surface-variant text-[18px]" aria-hidden="true">event</span>
+                <div class="flex flex-col min-w-0">
+                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Check-out</span>
+                  <span class="font-body text-body-sm text-on-surface truncate" data-design-text-token="body-sm">May 17, 2026</span>
+                </div>
+              </div>
+            </div>
+            <div class="flex items-center gap-2 px-3 py-2 rounded-DEFAULT bg-surface-container-low border border-outline-variant">
+              <span class="material-symbols-outlined text-on-surface-variant text-[18px]" aria-hidden="true">king_bed</span>
+              <div class="flex flex-col min-w-0">
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Guests &amp; Rooms</span>
+                <span class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">2 adults · 1 room</span>
+              </div>
+            </div>
+            <button type="submit" class="w-full inline-flex items-center justify-center rounded-full bg-brand-orange hover:bg-brand-orange-hover text-on-brand-orange py-3 transition-colors duration-state-change">
+              <span class="font-headline text-label-lg" data-design-text-token="label-lg">Search hotels</span>
+            </button>
+          </form>
+
+          <!-- Cruises Panel -->
+          <form id="mobile-panel-cruises" role="tabpanel" aria-labelledby="mobile-tab-cruises" onsubmit="event.preventDefault()" class="mobile-category-panel hidden flex-col gap-gutter-sm">
+            <div class="flex items-center gap-2 px-3 py-2.5 rounded-DEFAULT bg-surface-container-low border border-outline-variant">
+              <span class="material-symbols-outlined text-on-surface-variant text-[18px]" aria-hidden="true">sailing</span>
+              <div class="flex flex-col flex-1 min-w-0">
+                <label for="m-cruise-loc" class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Departure Location</label>
+                <input id="m-cruise-loc" type="text" value="Ha Long Bay, Lan Ha Bay, Can Tho" class="w-full border-0 bg-transparent p-0 font-body text-body-md text-on-surface focus:ring-0 truncate">
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <div class="flex items-center gap-2 px-3 py-2 rounded-DEFAULT bg-surface-container-low border border-outline-variant">
+                <span class="material-symbols-outlined text-on-surface-variant text-[18px]" aria-hidden="true">calendar_today</span>
+                <div class="flex flex-col min-w-0">
+                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Departure Date</span>
+                  <span class="font-body text-body-sm text-on-surface truncate" data-design-text-token="body-sm">May 18, 2026</span>
+                </div>
+              </div>
+              <div class="flex items-center gap-2 px-3 py-2 rounded-DEFAULT bg-surface-container-low border border-outline-variant">
+                <span class="material-symbols-outlined text-on-surface-variant text-[18px]" aria-hidden="true">schedule</span>
+                <div class="flex flex-col min-w-0">
+                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Duration</span>
+                  <span class="font-body text-body-sm text-on-surface truncate" data-design-text-token="body-sm">2 days · 1 night</span>
+                </div>
+              </div>
+            </div>
+            <div class="flex items-center gap-2 px-3 py-2 rounded-DEFAULT bg-surface-container-low border border-outline-variant">
+              <span class="material-symbols-outlined text-on-surface-variant text-[18px]" aria-hidden="true">group</span>
+              <div class="flex flex-col min-w-0">
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Guests</span>
+                <span class="font-body text-body-sm text-on-surface" data-design-text-token="body-sm">2 guests</span>
+              </div>
+            </div>
+            <button type="submit" class="w-full inline-flex items-center justify-center rounded-full bg-brand-orange hover:bg-brand-orange-hover text-on-brand-orange py-3 transition-colors duration-state-change">
+              <span class="font-headline text-label-lg" data-design-text-token="label-lg">Search cruises</span>
+            </button>
+          </form>
+
+          <!-- Transportation Panel -->
+          <form id="mobile-panel-transportation" role="tabpanel" aria-labelledby="mobile-tab-transportation" onsubmit="event.preventDefault()" class="mobile-category-panel hidden flex-col gap-gutter-sm">
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <div class="flex items-center gap-2 px-3 py-2 rounded-DEFAULT bg-surface-container-low border border-outline-variant">
+                <span class="material-symbols-outlined text-on-surface-variant text-[18px]" aria-hidden="true">flight_land</span>
+                <div class="flex flex-col min-w-0">
+                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">From</span>
+                  <span class="font-body text-body-sm text-on-surface truncate" data-design-text-token="body-sm">Noi Bai Airport</span>
+                </div>
+              </div>
+              <div class="flex items-center gap-2 px-3 py-2 rounded-DEFAULT bg-surface-container-low border border-outline-variant">
+                <span class="material-symbols-outlined text-on-surface-variant text-[18px]" aria-hidden="true">location_on</span>
+                <div class="flex flex-col min-w-0">
+                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">To</span>
+                  <span class="font-body text-body-sm text-on-surface truncate" data-design-text-token="body-sm">Hanoi Old Quarter</span>
+                </div>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <div class="flex items-center gap-2 px-3 py-2 rounded-DEFAULT bg-surface-container-low border border-outline-variant">
+                <span class="material-symbols-outlined text-on-surface-variant text-[18px]" aria-hidden="true">calendar_today</span>
+                <div class="flex flex-col min-w-0">
+                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Departure</span>
+                  <span class="font-body text-body-sm text-on-surface truncate" data-design-text-token="body-sm">May 14, 2026</span>
+                </div>
+              </div>
+              <div class="flex items-center gap-2 px-3 py-2 rounded-DEFAULT bg-surface-container-low border border-outline-variant">
+                <span class="material-symbols-outlined text-on-surface-variant text-[18px]" aria-hidden="true">group</span>
+                <div class="flex flex-col min-w-0">
+                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Passengers</span>
+                  <span class="font-body text-body-sm text-on-surface truncate" data-design-text-token="body-sm">One-way · 2 pax</span>
+                </div>
+              </div>
+            </div>
+            <button type="submit" class="w-full inline-flex items-center justify-center rounded-full bg-brand-orange hover:bg-brand-orange-hover text-on-brand-orange py-3 transition-colors duration-state-change">
+              <span class="font-headline text-label-lg" data-design-text-token="label-lg">Search rides</span>
+            </button>
+          </form>
+
+          <!-- Attractions Panel -->
+          <form id="mobile-panel-attractions" role="tabpanel" aria-labelledby="mobile-tab-attractions" onsubmit="event.preventDefault()" class="mobile-category-panel hidden flex-col gap-gutter-sm">
+            <div class="flex items-center gap-2 px-3 py-2.5 rounded-DEFAULT bg-surface-container-low border border-outline-variant">
+              <span class="material-symbols-outlined text-on-surface-variant text-[18px]" aria-hidden="true">local_activity</span>
+              <div class="flex flex-col flex-1 min-w-0">
+                <label for="m-attr-dest" class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Destination or Attraction</label>
+                <input id="m-attr-dest" type="text" value="Ba Na Hills, VinWonders Phu Quoc..." class="w-full border-0 bg-transparent p-0 font-body text-body-md text-on-surface focus:ring-0 truncate">
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <div class="flex items-center gap-2 px-3 py-2 rounded-DEFAULT bg-surface-container-low border border-outline-variant">
+                <span class="material-symbols-outlined text-on-surface-variant text-[18px]" aria-hidden="true">calendar_today</span>
+                <div class="flex flex-col min-w-0">
+                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Visit Date</span>
+                  <span class="font-body text-body-sm text-on-surface truncate" data-design-text-token="body-sm">May 20, 2026</span>
+                </div>
+              </div>
+              <div class="flex items-center gap-2 px-3 py-2 rounded-DEFAULT bg-surface-container-low border border-outline-variant">
+                <span class="material-symbols-outlined text-on-surface-variant text-[18px]" aria-hidden="true">group</span>
+                <div class="flex flex-col min-w-0">
+                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Visitors</span>
+                  <span class="font-body text-body-sm text-on-surface truncate" data-design-text-token="body-sm">2 adults</span>
+                </div>
+              </div>
+            </div>
+            <button type="submit" class="w-full inline-flex items-center justify-center rounded-full bg-brand-orange hover:bg-brand-orange-hover text-on-brand-orange py-3 transition-colors duration-state-change">
+              <span class="font-headline text-label-lg" data-design-text-token="label-lg">Search tickets</span>
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <!-- Section 1: Find your perfect stay (Hotels) -->
+      <section class="px-page-margin py-gutter-lg">
+        <div class="flex items-baseline justify-between mb-gutter-md">
+          <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">sell hotels</h2>
+          <a href="#hotels" class="font-label text-label-md text-secondary" data-design-text-token="label-md">View all</a>
+        </div>
+
+        <div class="grid grid-cols-1 gap-gutter-md">
+          <!-- Hotel 1 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col bg-surface rounded-md border border-outline-variant overflow-hidden shadow-sm">
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-surface-container">
+              <img src="images/image_2.png" alt="La Siesta Classic Ma May boutique hotel in Hanoi" class="w-full h-full object-cover">
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Save La Siesta Classic Ma May to wishlist" onclick="toggleMobileWishlist(this)" class="absolute top-3 right-3 inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface/90 text-on-surface shadow-sm">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite_border</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-1">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-wide" data-design-text-token="label-sm">Hanoi</span>
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">5-star hotel</span>
+              </div>
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">La Siesta Classic Ma May</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Free breakfast · Rooftop bar · Spa</p>
+              <div class="pt-gutter-sm flex items-center justify-between gap-2">
+                <div>
+                  <div class="flex items-center gap-1 mb-0.5">
+                    <span class="material-symbols-outlined text-star-amber text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                    <span class="font-label text-label-md text-on-surface tabular-nums" data-design-text-token="label-md">4.9</span>
+                    <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">(1,840)</span>
+                  </div>
+                  <span class="font-headline text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">2,450,000 ₫</span>
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm"> / night</span>
+                </div>
+                <button type="button" class="inline-flex items-center justify-center rounded-full bg-brand-orange hover:bg-brand-orange-hover text-on-brand-orange px-gutter-md py-2">
+                  <span class="font-headline text-label-sm" data-design-text-token="label-sm">View rooms</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Hotel 2 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col bg-surface rounded-md border border-outline-variant overflow-hidden shadow-sm">
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-surface-container">
+              <img src="images/image_3.png" alt="Hyatt Regency Danang Resort" class="w-full h-full object-cover">
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Save Hyatt Regency Danang Resort to wishlist" onclick="toggleMobileWishlist(this)" class="absolute top-3 right-3 inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface/90 text-on-surface shadow-sm">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite_border</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-1">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-wide" data-design-text-token="label-sm">Da Nang</span>
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">5-star resort</span>
+              </div>
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Hyatt Regency Danang Resort</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Private beach · Infinity pool · Kids club</p>
+              <div class="pt-gutter-sm flex items-center justify-between gap-2">
+                <div>
+                  <div class="flex items-center gap-1 mb-0.5">
+                    <span class="material-symbols-outlined text-star-amber text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                    <span class="font-label text-label-md text-on-surface tabular-nums" data-design-text-token="label-md">4.8</span>
+                    <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">(2,310)</span>
+                  </div>
+                  <span class="font-headline text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">4,680,000 ₫</span>
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm"> / night</span>
+                </div>
+                <button type="button" class="inline-flex items-center justify-center rounded-full bg-brand-orange hover:bg-brand-orange-hover text-on-brand-orange px-gutter-md py-2">
+                  <span class="font-headline text-label-sm" data-design-text-token="label-sm">View rooms</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Hotel 3 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col bg-surface rounded-md border border-outline-variant overflow-hidden shadow-sm">
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-surface-container">
+              <img src="images/image_4.png" alt="Anantara Hoi An Resort" class="w-full h-full object-cover">
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Save Anantara Hoi An Resort to wishlist" onclick="toggleMobileWishlist(this)" class="absolute top-3 right-3 inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface/90 text-on-surface shadow-sm">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite_border</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-1">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-wide" data-design-text-token="label-sm">Hoi An</span>
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">5-star resort</span>
+              </div>
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Anantara Hoi An Resort</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Riverfront garden · Pool · Free bikes</p>
+              <div class="pt-gutter-sm flex items-center justify-between gap-2">
+                <div>
+                  <div class="flex items-center gap-1 mb-0.5">
+                    <span class="material-symbols-outlined text-star-amber text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                    <span class="font-label text-label-md text-on-surface tabular-nums" data-design-text-token="label-md">4.9</span>
+                    <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">(1,420)</span>
+                  </div>
+                  <span class="font-headline text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">3,890,000 ₫</span>
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm"> / night</span>
+                </div>
+                <button type="button" class="inline-flex items-center justify-center rounded-full bg-brand-orange hover:bg-brand-orange-hover text-on-brand-orange px-gutter-md py-2">
+                  <span class="font-headline text-label-sm" data-design-text-token="label-sm">View rooms</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Hotel 4 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col bg-surface rounded-md border border-outline-variant overflow-hidden shadow-sm">
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-surface-container">
+              <img src="images/image_5.png" alt="JW Marriott Phu Quoc Emerald Bay" class="w-full h-full object-cover">
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Save JW Marriott Phu Quoc to wishlist" onclick="toggleMobileWishlist(this)" class="absolute top-3 right-3 inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface/90 text-on-surface shadow-sm">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite_border</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-1">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-wide" data-design-text-token="label-sm">Phu Quoc</span>
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">5-star resort</span>
+              </div>
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">JW Marriott Phu Quoc Emerald Bay</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Khem Beachfront · Spa · Water sports</p>
+              <div class="pt-gutter-sm flex items-center justify-between gap-2">
+                <div>
+                  <div class="flex items-center gap-1 mb-0.5">
+                    <span class="material-symbols-outlined text-star-amber text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                    <span class="font-label text-label-md text-on-surface tabular-nums" data-design-text-token="label-md">4.9</span>
+                    <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">(1,950)</span>
+                  </div>
+                  <span class="font-headline text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">6,200,000 ₫</span>
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm"> / night</span>
+                </div>
+                <button type="button" class="inline-flex items-center justify-center rounded-full bg-brand-orange hover:bg-brand-orange-hover text-on-brand-orange px-gutter-md py-2">
+                  <span class="font-headline text-label-sm" data-design-text-token="label-sm">View rooms</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 2: Discover Vietnam by cruise (Cruises) -->
+      <section class="px-page-margin py-gutter-lg">
+        <div class="flex items-baseline justify-between mb-gutter-md">
+          <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">cruise</h2>
+          <a href="#cruises" class="font-label text-label-md text-secondary" data-design-text-token="label-md">View all</a>
+        </div>
+
+        <div class="grid grid-cols-1 gap-gutter-md">
+          <!-- Cruise 1 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col bg-surface rounded-md border border-outline-variant overflow-hidden shadow-sm">
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-surface-container">
+              <img src="images/image_6.png" alt="Ambassador Signature Cruise in Ha Long Bay" class="w-full h-full object-cover">
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Save Ambassador Signature Cruise to wishlist" onclick="toggleMobileWishlist(this)" class="absolute top-3 right-3 inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface/90 text-on-surface shadow-sm">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite_border</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-1">
+              <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-wide" data-design-text-token="label-sm">Ha Long Bay · Sung Sot Cave</span>
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Ambassador Signature Cruise</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">2 days · 1 night · Balcony suite</p>
+              <div class="pt-gutter-sm flex items-center justify-between gap-2">
+                <div>
+                  <div class="flex items-center gap-1 mb-0.5">
+                    <span class="material-symbols-outlined text-star-amber text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                    <span class="font-label text-label-md text-on-surface tabular-nums" data-design-text-token="label-md">4.9</span>
+                    <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">(1,620)</span>
+                  </div>
+                  <span class="font-headline text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">4,290,000 ₫</span>
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm"> / person</span>
+                </div>
+                <button type="button" class="inline-flex items-center justify-center rounded-full bg-brand-orange hover:bg-brand-orange-hover text-on-brand-orange px-gutter-md py-2">
+                  <span class="font-headline text-label-sm" data-design-text-token="label-sm">View cruise</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cruise 2 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col bg-surface rounded-md border border-outline-variant overflow-hidden shadow-sm">
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-surface-container">
+              <img src="images/image_7.png" alt="Orchid Trendy Cruise in Lan Ha Bay" class="w-full h-full object-cover">
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Save Orchid Trendy Cruise to wishlist" onclick="toggleMobileWishlist(this)" class="absolute top-3 right-3 inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface/90 text-on-surface shadow-sm">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite_border</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-1">
+              <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-wide" data-design-text-token="label-sm">Lan Ha Bay · Cat Ba Island</span>
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Orchid Trendy Luxury Cruise</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">2 days · 1 night · Ocean view cabin</p>
+              <div class="pt-gutter-sm flex items-center justify-between gap-2">
+                <div>
+                  <div class="flex items-center gap-1 mb-0.5">
+                    <span class="material-symbols-outlined text-star-amber text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                    <span class="font-label text-label-md text-on-surface tabular-nums" data-design-text-token="label-md">4.8</span>
+                    <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">(980)</span>
+                  </div>
+                  <span class="font-headline text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">3,850,000 ₫</span>
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm"> / person</span>
+                </div>
+                <button type="button" class="inline-flex items-center justify-center rounded-full bg-brand-orange hover:bg-brand-orange-hover text-on-brand-orange px-gutter-md py-2">
+                  <span class="font-headline text-label-sm" data-design-text-token="label-sm">View cruise</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cruise 3 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col bg-surface rounded-md border border-outline-variant overflow-hidden shadow-sm">
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-surface-container">
+              <img src="images/image_8.png" alt="Dragon Legend Heritage Junk in Bai Tu Long Bay" class="w-full h-full object-cover">
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Save Dragon Legend Heritage Junk to wishlist" onclick="toggleMobileWishlist(this)" class="absolute top-3 right-3 inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface/90 text-on-surface shadow-sm">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite_border</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-1">
+              <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-wide" data-design-text-token="label-sm">Bai Tu Long Bay · Vung Vieng</span>
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Dragon Legend Heritage Junk</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">3 days · 2 nights · Teak cabin</p>
+              <div class="pt-gutter-sm flex items-center justify-between gap-2">
+                <div>
+                  <div class="flex items-center gap-1 mb-0.5">
+                    <span class="material-symbols-outlined text-star-amber text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                    <span class="font-label text-label-md text-on-surface tabular-nums" data-design-text-token="label-md">4.9</span>
+                    <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">(740)</span>
+                  </div>
+                  <span class="font-headline text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">5,900,000 ₫</span>
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm"> / person</span>
+                </div>
+                <button type="button" class="inline-flex items-center justify-center rounded-full bg-brand-orange hover:bg-brand-orange-hover text-on-brand-orange px-gutter-md py-2">
+                  <span class="font-headline text-label-sm" data-design-text-token="label-sm">View cruise</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Cruise 4 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col bg-surface rounded-md border border-outline-variant overflow-hidden shadow-sm">
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-surface-container">
+              <img src="images/image_9.png" alt="Mekong Eyes Classic Sampan" class="w-full h-full object-cover">
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Save Mekong Eyes Classic Sampan to wishlist" onclick="toggleMobileWishlist(this)" class="absolute top-3 right-3 inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface/90 text-on-surface shadow-sm">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite_border</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-1">
+              <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-wide" data-design-text-token="label-sm">Mekong Delta · Can Tho</span>
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Mekong Eyes Classic Sampan</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">2 days · 1 night · Riverside cabin</p>
+              <div class="pt-gutter-sm flex items-center justify-between gap-2">
+                <div>
+                  <div class="flex items-center gap-1 mb-0.5">
+                    <span class="material-symbols-outlined text-star-amber text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                    <span class="font-label text-label-md text-on-surface tabular-nums" data-design-text-token="label-md">4.7</span>
+                    <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">(615)</span>
+                  </div>
+                  <span class="font-headline text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">3,450,000 ₫</span>
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm"> / person</span>
+                </div>
+                <button type="button" class="inline-flex items-center justify-center rounded-full bg-brand-orange hover:bg-brand-orange-hover text-on-brand-orange px-gutter-md py-2">
+                  <span class="font-headline text-label-sm" data-design-text-token="label-sm">View cruise</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 3: Travel smoothly across Vietnam (Transportation) -->
+      <section class="px-page-margin py-gutter-lg">
+        <div class="flex items-baseline justify-between mb-gutter-md">
+          <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">transportations</h2>
+          <a href="#transportation" class="font-label text-label-md text-secondary" data-design-text-token="label-md">View all</a>
+        </div>
+
+        <div class="grid grid-cols-1 gap-gutter-md">
+          <!-- Transport 1 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col bg-surface rounded-md border border-outline-variant overflow-hidden shadow-sm">
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-surface-container">
+              <img src="images/image_10.png" alt="Private sedan airport transfer at Noi Bai Airport" class="w-full h-full object-cover">
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Save Noi Bai Airport transfer to wishlist" onclick="toggleMobileWishlist(this)" class="absolute top-3 right-3 inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface/90 text-on-surface shadow-sm">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite_border</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-1">
+              <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-wide" data-design-text-token="label-sm">Airport Transfer · Sedan</span>
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Noi Bai Airport → Hanoi Old Quarter</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">~45 mins · Private service</p>
+              <div class="pt-gutter-sm flex items-center justify-between gap-2">
+                <div>
+                  <span class="font-headline text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">380,000 ₫</span>
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm"> / vehicle</span>
+                </div>
+                <button type="button" class="inline-flex items-center justify-center rounded-full bg-brand-orange hover:bg-brand-orange-hover text-on-brand-orange px-gutter-md py-2">
+                  <span class="font-headline text-label-sm" data-design-text-token="label-sm">View options</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Transport 2 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col bg-surface rounded-md border border-outline-variant overflow-hidden shadow-sm">
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-surface-container">
+              <img src="images/image_11.png" alt="Private MPV transfer between Da Nang Airport and Hoi An" class="w-full h-full object-cover">
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Save Da Nang to Hoi An transfer to wishlist" onclick="toggleMobileWishlist(this)" class="absolute top-3 right-3 inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface/90 text-on-surface shadow-sm">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite_border</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-1">
+              <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-wide" data-design-text-token="label-sm">Private Car · MPV</span>
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Da Nang Airport → Hoi An</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">~50 mins · Private service</p>
+              <div class="pt-gutter-sm flex items-center justify-between gap-2">
+                <div>
+                  <span class="font-headline text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">420,000 ₫</span>
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm"> / vehicle</span>
+                </div>
+                <button type="button" class="inline-flex items-center justify-center rounded-full bg-brand-orange hover:bg-brand-orange-hover text-on-brand-orange px-gutter-md py-2">
+                  <span class="font-headline text-label-sm" data-design-text-token="label-sm">View options</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Transport 3 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col bg-surface rounded-md border border-outline-variant overflow-hidden shadow-sm">
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-surface-container">
+              <img src="images/image_12.png" alt="VIP cabin sleeper bus to Sa Pa" class="w-full h-full object-cover">
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Save Hanoi to Sa Pa sleeper bus to wishlist" onclick="toggleMobileWishlist(this)" class="absolute top-3 right-3 inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface/90 text-on-surface shadow-sm">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite_border</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-1">
+              <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-wide" data-design-text-token="label-sm">Intercity Bus · VIP Cabin</span>
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Hanoi → Sa Pa by sleeper bus</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">~5.5 hours · Shared service</p>
+              <div class="pt-gutter-sm flex items-center justify-between gap-2">
+                <div>
+                  <span class="font-headline text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">450,000 ₫</span>
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm"> / person</span>
+                </div>
+                <button type="button" class="inline-flex items-center justify-center rounded-full bg-brand-orange hover:bg-brand-orange-hover text-on-brand-orange px-gutter-md py-2">
+                  <span class="font-headline text-label-sm" data-design-text-token="label-sm">View options</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Transport 4 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col bg-surface rounded-md border border-outline-variant overflow-hidden shadow-sm">
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-surface-container">
+              <img src="images/image_13.png" alt="Scenic train from Hue to Da Nang" class="w-full h-full object-cover">
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Save Hue to Da Nang train to wishlist" onclick="toggleMobileWishlist(this)" class="absolute top-3 right-3 inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface/90 text-on-surface shadow-sm">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite_border</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-1">
+              <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-wide" data-design-text-token="label-sm">Scenic Rail · Soft Seat</span>
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Hue → Da Nang by train</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">~2.5 hours · Shared service</p>
+              <div class="pt-gutter-sm flex items-center justify-between gap-2">
+                <div>
+                  <span class="font-headline text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">240,000 ₫</span>
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm"> / person</span>
+                </div>
+                <button type="button" class="inline-flex items-center justify-center rounded-full bg-brand-orange hover:bg-brand-orange-hover text-on-brand-orange px-gutter-md py-2">
+                  <span class="font-headline text-label-sm" data-design-text-token="label-sm">View options</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 4: Tickets to Vietnam's must-see attractions (Attraction Tickets) -->
+      <section class="px-page-margin py-gutter-lg">
+        <div class="flex items-baseline justify-between mb-gutter-md">
+          <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">tickets of sightseeing</h2>
+          <a href="#attractions" class="font-label text-label-md text-secondary shrink-0 ml-2" data-design-text-token="label-md">View all</a>
+        </div>
+
+        <div class="grid grid-cols-1 gap-gutter-md">
+          <!-- Attraction 1 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col bg-surface rounded-md border border-outline-variant overflow-hidden shadow-sm">
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-surface-container">
+              <img src="images/image_14.png" alt="Sun World Ba Na Hills in Da Nang" class="w-full h-full object-cover">
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Save Ba Na Hills ticket to wishlist" onclick="toggleMobileWishlist(this)" class="absolute top-3 right-3 inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface/90 text-on-surface shadow-sm">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite_border</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-1">
+              <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-wide" data-design-text-token="label-sm">Da Nang</span>
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Sun World Ba Na Hills</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Cable car &amp; Golden Bridge entry</p>
+              <div class="pt-gutter-sm flex items-center justify-between gap-2">
+                <div>
+                  <div class="flex items-center gap-1 mb-0.5">
+                    <span class="material-symbols-outlined text-star-amber text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                    <span class="font-label text-label-md text-on-surface tabular-nums" data-design-text-token="label-md">4.8</span>
+                    <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">(5,810)</span>
+                  </div>
+                  <span class="font-headline text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">900,000 ₫</span>
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm"> / person</span>
+                </div>
+                <button type="button" class="inline-flex items-center justify-center rounded-full bg-brand-orange hover:bg-brand-orange-hover text-on-brand-orange px-gutter-md py-2">
+                  <span class="font-headline text-label-sm" data-design-text-token="label-sm">View tickets</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Attraction 2 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col bg-surface rounded-md border border-outline-variant overflow-hidden shadow-sm">
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-surface-container">
+              <img src="images/image_15.png" alt="VinWonders Phu Quoc theme park" class="w-full h-full object-cover">
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Save VinWonders Phu Quoc ticket to wishlist" onclick="toggleMobileWishlist(this)" class="absolute top-3 right-3 inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface/90 text-on-surface shadow-sm">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite_border</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-1">
+              <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-wide" data-design-text-token="label-sm">Phu Quoc</span>
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">VinWonders Phu Quoc</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Full-day theme park &amp; aquarium pass</p>
+              <div class="pt-gutter-sm flex items-center justify-between gap-2">
+                <div>
+                  <div class="flex items-center gap-1 mb-0.5">
+                    <span class="material-symbols-outlined text-star-amber text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                    <span class="font-label text-label-md text-on-surface tabular-nums" data-design-text-token="label-md">4.7</span>
+                    <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">(3,240)</span>
+                  </div>
+                  <span class="font-headline text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">950,000 ₫</span>
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm"> / person</span>
+                </div>
+                <button type="button" class="inline-flex items-center justify-center rounded-full bg-brand-orange hover:bg-brand-orange-hover text-on-brand-orange px-gutter-md py-2">
+                  <span class="font-headline text-label-sm" data-design-text-token="label-sm">View tickets</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Attraction 3 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col bg-surface rounded-md border border-outline-variant overflow-hidden shadow-sm">
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-surface-container">
+              <img src="images/image_16.png" alt="Sun World Fansipan Legend cable car in Sa Pa" class="w-full h-full object-cover">
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Save Fansipan Legend ticket to wishlist" onclick="toggleMobileWishlist(this)" class="absolute top-3 right-3 inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface/90 text-on-surface shadow-sm">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite_border</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-1">
+              <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-wide" data-design-text-token="label-sm">Sa Pa</span>
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Sun World Fansipan Legend</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Round-trip cable car &amp; peak pass</p>
+              <div class="pt-gutter-sm flex items-center justify-between gap-2">
+                <div>
+                  <div class="flex items-center gap-1 mb-0.5">
+                    <span class="material-symbols-outlined text-star-amber text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                    <span class="font-label text-label-md text-on-surface tabular-nums" data-design-text-token="label-md">4.9</span>
+                    <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">(2,670)</span>
+                  </div>
+                  <span class="font-headline text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">850,000 ₫</span>
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm"> / person</span>
+                </div>
+                <button type="button" class="inline-flex items-center justify-center rounded-full bg-brand-orange hover:bg-brand-orange-hover text-on-brand-orange px-gutter-md py-2">
+                  <span class="font-headline text-label-sm" data-design-text-token="label-sm">View tickets</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Attraction 4 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col bg-surface rounded-md border border-outline-variant overflow-hidden shadow-sm">
+            <div class="relative aspect-[4/3] w-full overflow-hidden bg-surface-container">
+              <img src="images/image_17.png" alt="Hue Imperial City Citadel" class="w-full h-full object-cover">
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Save Hue Imperial City ticket to wishlist" onclick="toggleMobileWishlist(this)" class="absolute top-3 right-3 inline-flex items-center justify-center w-9 h-9 rounded-full bg-surface/90 text-on-surface shadow-sm">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">favorite_border</span>
+              </button>
+            </div>
+            <div class="p-gutter-md flex flex-col gap-1">
+              <span class="font-label text-label-sm text-on-surface-variant uppercase tracking-wide" data-design-text-token="label-sm">Hue</span>
+              <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Hue Imperial City</h3>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Skip-the-line heritage complex ticket</p>
+              <div class="pt-gutter-sm flex items-center justify-between gap-2">
+                <div>
+                  <div class="flex items-center gap-1 mb-0.5">
+                    <span class="material-symbols-outlined text-star-amber text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+                    <span class="font-label text-label-md text-on-surface tabular-nums" data-design-text-token="label-md">4.8</span>
+                    <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">(4,110)</span>
+                  </div>
+                  <span class="font-headline text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">200,000 ₫</span>
+                  <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm"> / person</span>
+                </div>
+                <button type="button" class="inline-flex items-center justify-center rounded-full bg-brand-orange hover:bg-brand-orange-hover text-on-brand-orange px-gutter-md py-2">
+                  <span class="font-headline text-label-sm" data-design-text-token="label-sm">View tickets</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Section 7: Why book with VietJourney? -->
+      <section class="bg-surface-container-low border-t border-outline-variant mt-gutter-lg">
+        <div class="px-page-margin py-gutter-xl">
+          <h2 class="font-headline text-headline-md text-on-surface mb-gutter-lg" data-design-text-token="headline-md">Why book with VietJourney?</h2>
+
+          <div class="grid grid-cols-1 gap-gutter-lg">
+            <div class="flex items-start gap-gutter-md">
+              <div class="w-10 h-10 shrink-0 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">explore</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Experiences worth traveling for</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Discover iconic sights and authentic local experiences.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-gutter-md">
+              <div class="w-10 h-10 shrink-0 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">verified_user</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Book with confidence</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Find clear activity details and helpful traveler reviews.</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-gutter-md">
+              <div class="w-10 h-10 shrink-0 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">support_agent</span>
+              </div>
+              <div class="flex flex-col gap-1">
+                <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Support when you need it</h3>
+                <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Get help planning and managing your experiences.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Section 8: Mobile Footer -->
+    <footer class="bg-footer-bg text-on-footer">
+      <div class="px-page-margin py-gutter-xl flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-sm">
+          <label for="mobile-footer-lang" class="font-label text-label-sm text-on-footer-muted" data-design-text-token="label-sm">Language</label>
+          <select id="mobile-footer-lang" class="bg-primary text-on-footer border border-on-footer/30 rounded-DEFAULT px-3 py-2 font-body text-body-md">
+            <option value="en" selected>English</option>
+          </select>
+
+          <label for="mobile-footer-currency" class="font-label text-label-sm text-on-footer-muted mt-2" data-design-text-token="label-sm">Currency</label>
+          <select id="mobile-footer-currency" class="bg-primary text-on-footer border border-on-footer/30 rounded-DEFAULT px-3 py-2 font-body text-body-md">
+            <option value="VND" selected>Vietnamese Dong (₫)</option>
+          </select>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-md pt-gutter-md border-t border-on-footer/15">
+          <a href="#about-us" class="font-body text-body-md text-on-footer-muted" data-design-text-token="body-md">About Us</a>
+          <a href="#help-center" class="font-body text-body-md text-on-footer-muted" data-design-text-token="body-md">Help Center</a>
+          <a href="#contact" class="font-body text-body-md text-on-footer-muted" data-design-text-token="body-md">Contact</a>
+          <a href="#terms" class="font-body text-body-md text-on-footer-muted" data-design-text-token="body-md">Terms &amp; Conditions</a>
+          <a href="#privacy" class="font-body text-body-md text-on-footer-muted" data-design-text-token="body-md">Privacy Policy</a>
+          <a href="#become-supplier" class="font-body text-body-md text-on-footer-muted" data-design-text-token="body-md">Become a Supplier</a>
+        </div>
+
+        <p class="font-body text-body-sm text-on-footer-muted pt-gutter-sm border-t border-on-footer/15" data-design-text-token="body-sm">© 2026 VietJourney. Crafted for travelers exploring Vietnam.</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    function toggleMobileWishlist(btn) {
+      const icon = btn.querySelector('.material-symbols-outlined');
+      const countEl = document.querySelector('#mobile-wishlist-count span');
+      let count = parseInt(countEl.textContent || '0', 10);
+      if (icon.textContent.trim() === 'favorite_border') {
+        icon.textContent = 'favorite';
+        icon.style.fontVariationSettings = "'FILL' 1";
+        icon.classList.add('text-discount-red');
+        count += 1;
+      } else {
+        icon.textContent = 'favorite_border';
+        icon.style.fontVariationSettings = "'FILL' 0";
+        icon.classList.remove('text-discount-red');
+        count = Math.max(0, count - 1);
+      }
+      countEl.textContent = String(count);
+    }
+
+    function switchMobileCategory(category) {
+      document.querySelectorAll('.mobile-category-tab').forEach((tab) => {
+        const isActive = tab.dataset.category === category;
+        tab.setAttribute('aria-selected', isActive ? 'true' : 'false');
+        tab.classList.toggle('border-brand-orange', isActive);
+        tab.classList.toggle('text-primary', isActive);
+        tab.classList.toggle('border-transparent', !isActive);
+        tab.classList.toggle('text-on-surface-variant', !isActive);
+        const icon = tab.querySelector('.material-symbols-outlined');
+        if (icon) {
+          icon.classList.toggle('text-brand-orange', isActive);
+        }
+      });
+
+      document.querySelectorAll('.mobile-category-panel').forEach((panel) => {
+        const isTarget = panel.id === 'mobile-panel-' + category;
+        panel.classList.toggle('hidden', !isTarget);
+        panel.classList.toggle('flex', isTarget);
+      });
+    }
+  </script>
+
+
+</body></html>
